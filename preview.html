@@ -1,0 +1,1966 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  [설정] 카카오톡 채널 URL (단일 관리 지점)
+  - 카톡 CTA 버튼은 모두 아래 JS 상수 KAKAO_CHANNEL_URL 하나만 사용합니다.
+  - URL을 바꾸려면 이 파일 하단 <script> 안의
+        const KAKAO_CHANNEL_URL = '...';
+    한 줄만 수정하면 모든 카톡 버튼에 일괄 적용됩니다.
+  - (URL 미정 시 'KAKAO_CHANNEL_URL_HERE' 로 두면 됩니다.)
+  ============================================================
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>보조금 정산 검증·정산보고서 양식 | 보조금 사업비 정산 전문 센터</title>
+<meta name="description" content="국고·지방보조금 정산 검증 전문. 삼일회계법인 감사본부 출신 공인회계사. 보조사업 정산보고서·검증보고서 별지 서식 무료 다운로드. 2026년 개정 작성지침 기준, 24시간 견적 회신.">
+<meta name="keywords" content="보조금 정산 검증, 국고보조금, 지방보조금, e나라도움, 보탬e, 정산 검증 회계법인, 보조사업자 회계감사, R&D 정산, 정산보고서 양식, 정산보고서 서식, 검증보고서 양식, 보조사업 실적보고서, 보조비목별 총괄명세서, 일자별 집행내역, 별지 서식 다운로드, 보조금 관리에 관한 법률 제27조">
+<link rel="canonical" href="https://beyondcpa.github.io/subsidy/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="비욘드택스 (보조금 사업비 정산 전문 센터)">
+
+<!-- Open Graph / SNS 공유 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="보조금 사업비 정산 전문 센터">
+<meta property="og:title" content="보조금 정산 검증·정산보고서 양식 | 보조금 사업비 정산 전문 센터">
+<meta property="og:description" content="국고·지방보조금 정산 검증 전문. 삼일회계법인 감사본부 출신 공인회계사. 정산보고서·검증보고서 별지 서식 무료 다운로드. 24시간 견적 회신.">
+<meta property="og:image" content="https://beyondcpa.github.io/subsidy/team.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="698">
+<meta property="og:url" content="https://beyondcpa.github.io/subsidy/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="보조금 정산 검증·정산보고서 양식 | 보조금 사업비 정산 전문 센터">
+<meta name="twitter:description" content="국고·지방보조금 정산 검증 전문. 삼일회계법인 감사본부 출신 공인회계사. 정산·검증보고서 별지 서식 무료 다운로드.">
+<meta name="twitter:image" content="https://beyondcpa.github.io/subsidy/team.jpg">
+
+<!-- 파비콘 (탭·검색결과·북마크 아이콘) -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+<meta name="theme-color" content="#0065f8">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+
+<style>
+:root {
+  --primary: #0065f8;
+  --primary-dark: #0052cc;
+  --primary-bg: #e6f0ff;
+  --primary-bg-soft: #f0f6ff;
+  --accent: #fbbf24;
+  --black: #0a0e1a;
+  --text: #1a202c;
+  --text-mid: #4a5568;
+  --text-soft: #6b7280;
+  --bg: #ffffff;
+  --bg-soft: #f7f8fb;
+  --bg-soft2: #eef1f6;
+  --line: #e5e8ef;
+  --line-strong: #cbd1dd;
+  --danger-bg: #fef2f2;
+  --danger: #dc2626;
+  --success-bg: #ecfdf5;
+  --success: #059669;
+  --font: 'Pretendard Variable', Pretendard, -apple-system, sans-serif;
+  --shadow-sm: 0 1px 3px rgba(10,14,26,0.04);
+  --shadow: 0 8px 24px rgba(10,14,26,0.06);
+  --shadow-lg: 0 20px 48px rgba(0,101,248,0.12);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font); color: var(--text); background: var(--bg);
+  font-size: 19px; line-height: 1.8; -webkit-font-smoothing: antialiased; letter-spacing: -0.01em;
+  word-break: keep-all; overflow-wrap: break-word;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+.container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+section { padding: 80px 0; }
+@media (max-width: 768px) { section { padding: 56px 0; } .container { padding: 0 20px; } }
+
+/* '합리적인 비용' 강조 */
+.hl-cost { color: var(--primary); font-weight: 800; white-space: nowrap; }
+.hl-cpa { color: var(--accent); font-weight: 900; }
+
+/* NAV */
+.nav { position: sticky; top: 0; background: rgba(255,255,255,0.88); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); z-index: 100; }
+.nav-inner { max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand-mark { width: 32px; height: 32px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 900; color: white; font-size: 16px; }
+.brand-name { font-weight: 800; font-size: 15px; color: var(--black); line-height: 1.1; }
+.brand-name-lg { font-size: clamp(16px, 2.3vw, 21px); line-height: 1.2; letter-spacing: -0.02em; }
+.brand-firm { font-size: 12.5px; color: var(--primary); font-weight: 700; margin-top: 3px; }
+.brand-sub { font-size: 10.5px; color: var(--text-soft); margin-top: 2px; font-weight: 500; }
+.nav-cta { background: var(--primary); color: white; padding: 10px 18px; font-weight: 700; font-size: 13.5px; border-radius: 10px; transition: all 0.2s; }
+.nav-cta:hover { background: var(--primary-dark); }
+.nav-actions { display: flex; align-items: center; gap: 18px; }
+.nav-link { font-size: 15px; font-weight: 700; color: var(--text-mid); transition: color 0.2s; }
+.nav-link:hover { color: var(--primary); }
+.nav-home { background: var(--accent); color: var(--black); padding: 10px 16px; font-weight: 800; font-size: 14px; border-radius: 10px; transition: all 0.2s; white-space: nowrap; }
+.nav-home:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(251,191,36,0.45); filter: brightness(1.04); }
+@media (max-width: 560px) { .nav-link, .nav-home { display: none; } }
+
+/* HERO */
+.hero { padding: 80px 0 64px; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: 0; right: -200px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(0,101,248,0.08), transparent 70%); }
+.hero-inner { max-width: 1120px; margin: 0 auto; padding: 0 24px; position: relative; }
+.hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--primary-bg); color: var(--primary); padding: 9px 17px; border-radius: 100px; font-size: 14.5px; font-weight: 700; margin-bottom: 24px; }
+.hero-badge::before { content: ''; width: 6px; height: 6px; background: var(--primary); border-radius: 50%; animation: pulse 2s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+/* 스크롤 등장 애니메이션 */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s cubic-bezier(0.2,0.7,0.2,1), transform 0.7s cubic-bezier(0.2,0.7,0.2,1); will-change: opacity, transform; }
+.reveal.reveal-left { transform: translateX(-40px); }
+.reveal.reveal-right { transform: translateX(40px); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1 !important; transform: none !important; transition: none !important; } }
+
+/* 히어로 진입 애니메이션은 reveal(스크롤 재생) 시스템으로 처리 */
+.hero h1 { font-size: clamp(32px, 6vw, 56px); font-weight: 800; line-height: 1.15; letter-spacing: -0.035em; color: var(--black); margin-bottom: 14px; }
+.hero h1 span { color: var(--primary); }
+.hero-lead { font-size: clamp(17px, 2.1vw, 23px); font-weight: 800; color: var(--primary); letter-spacing: -0.02em; margin-bottom: 22px; }
+.hero-sub { font-size: clamp(16.5px, 1.9vw, 20px); color: var(--text-mid); max-width: 660px; margin-bottom: 32px; line-height: 1.7; }
+.hero-ctas { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 56px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 15px 26px; border-radius: 12px; font-weight: 700; font-size: 15px; transition: all 0.2s; border: 1.5px solid transparent; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.btn-kakao { background: #FEE500; color: #191919; }
+.btn-kakao:hover { background: #FFDC00; transform: translateY(-2px); }
+.btn-ghost { background: white; color: var(--black); border-color: var(--line-strong); }
+.btn-ghost:hover { border-color: var(--primary); color: var(--primary); }
+.hero-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 28px; padding: 32px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stat-num { font-size: clamp(30px, 5vw, 42px); font-weight: 900; color: var(--black); line-height: 1; letter-spacing: -0.04em; margin-bottom: 6px; }
+.stat-num .accent { color: var(--primary); }
+.stat-num.sm { font-size: clamp(22px, 3vw, 31px); }
+.stat-label { font-size: 13.5px; color: var(--text-soft); font-weight: 500; }
+/* ===== 배경 동영상 ===== */
+.bg-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: none; }
+.bg-video-overlay { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+/* 히어로: 동영상 위 화이트 좌우 그라데이션(왼쪽 진함→오른쪽 옅음) + 어두운 텍스트 */
+.hero.has-video { background: #fff; }
+.hero.has-video .bg-video-overlay { background: linear-gradient(90deg, rgba(255,255,255,0.93) 0%, rgba(255,255,255,0.82) 38%, rgba(255,255,255,0.44) 72%, rgba(255,255,255,0.22) 100%); }
+.hero.has-video .hero-inner { position: relative; z-index: 2; }
+.hero.has-video h1, .hero.has-video .hero-lead, .hero.has-video .hero-sub, .hero.has-video .stat-num, .hero.has-video .stat-label { text-shadow: 0 1px 10px rgba(255,255,255,0.9); }
+.hero.has-video .hero-sub { color: #1e2430; }
+.hero.has-video .stat-label { color: #2c3543; font-weight: 600; }
+.hero.has-video .hl-cpa { color: var(--primary); }
+/* 히어로: 왼쪽 텍스트 + 오른쪽 사진 팝업 카드 (배경은 동영상) */
+.hero.has-video .hero-inner { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 46px; align-items: center; }
+.hero-copy { grid-column: 1; min-width: 0; }
+.hero-photo-card { grid-column: 2; justify-self: end; width: 100%; max-width: 410px; position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: 4 / 3.1; box-shadow: 0 30px 70px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.16); animation: heroCardFloat 6s ease-in-out infinite; }
+.hero-photo-card img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.hero-stats { grid-column: 1 / -1; }
+@keyframes heroCardFloat { 0% { transform: translateY(0); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .hero-photo-card { animation: none; } }
+@media (max-width: 860px) {
+  .hero.has-video .hero-inner { grid-template-columns: 1fr; gap: 32px; }
+  .hero-photo-card { grid-column: 1; max-width: 480px; aspect-ratio: 16 / 10; }
+}
+/* 자가진단·견적: 이미 어두운 섹션 → 기존 그라데이션을 동영상 위 오버레이로 재사용 */
+.diagnose .bg-video-overlay { background: linear-gradient(180deg, rgba(10,20,40,0.72) 0%, rgba(10,20,40,0.64) 100%); }
+.quote .bg-video-overlay { background: linear-gradient(180deg, rgba(10,14,26,0.74) 0%, rgba(10,14,26,0.66) 100%); }
+.diagnose .container, .quote .container { position: relative; z-index: 2; }
+/* 모션 최소화 선호 시 정지 배경으로 대체 */
+@media (prefers-reduced-motion: reduce) { .bg-video { display: none; } }
+
+/* 결정촉진 블록 (히어로 직후) */
+.urgent { padding: 48px 0; background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.urgent-head { text-align: center; font-size: clamp(22px, 3.4vw, 30px); font-weight: 800; letter-spacing: -0.03em; color: var(--black); line-height: 1.3; margin-bottom: 26px; }
+.urgent-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.urgent-card { display: flex; align-items: flex-start; gap: 12px; background: var(--bg); border: 1px solid var(--line); border-left: 4px solid var(--primary); border-radius: 14px; padding: 18px 18px; }
+.urgent-card .uc-no { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--primary-bg); color: var(--primary); font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+.urgent-card .uc-txt { font-size: 16px; font-weight: 700; color: var(--text); line-height: 1.5; }
+.urgent-cta { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-top: 26px; }
+.urgent-note { font-size: 14.5px; color: var(--text-soft); font-weight: 600; }
+@media (max-width: 768px) { .urgent-grid { grid-template-columns: 1fr; } .urgent { padding: 40px 0; } }
+
+/* SECTION COMMON */
+.section-head { margin-bottom: 40px; }
+.section-head.center { text-align: center; }
+.section-tag { display: inline-block; font-size: 19px; font-weight: 900; color: var(--primary); letter-spacing: 0.14em; margin-bottom: 14px; text-transform: uppercase; }
+.section-title { font-size: clamp(26px, 4vw, 38px); font-weight: 800; letter-spacing: -0.03em; color: var(--black); line-height: 1.25; margin-bottom: 14px; }
+.section-desc { font-size: 20.5px; color: var(--text-mid); max-width: 720px; line-height: 1.8; }
+.section-head.center .section-desc { margin: 0 auto; }
+
+/* 자가진단 */
+.diagnose { background: linear-gradient(180deg, var(--black) 0%, #0a1428 100%); color: white; position: relative; overflow: hidden; }
+.diagnose::before { content: ''; position: absolute; top: -100px; left: -100px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(0,101,248,0.2), transparent 70%); }
+.diagnose .section-title { color: white; }
+.diagnose .section-desc { color: rgba(255,255,255,0.7); }
+.diagnose .section-tag { color: #66a3ff; }
+.diag-card { max-width: 680px; margin: 0 auto; background: white; color: var(--text); border-radius: 22px; padding: 40px; box-shadow: 0 24px 60px rgba(0,0,0,0.3); }
+@media (max-width: 600px) { .diag-card { padding: 28px 22px; border-radius: 18px; } }
+.diag-progress { display: flex; gap: 6px; margin-bottom: 28px; }
+.diag-progress-bar { flex: 1; height: 4px; background: var(--line); border-radius: 2px; }
+.diag-progress-bar.done { background: var(--primary); }
+.diag-step-label { font-size: 13px; color: var(--text-soft); font-weight: 600; margin-bottom: 10px; }
+.diag-question { font-size: 23px; font-weight: 800; color: var(--black); margin-bottom: 24px; letter-spacing: -0.02em; line-height: 1.45; }
+.diag-options { display: flex; flex-direction: column; gap: 10px; }
+.diag-option { padding: 17px 20px; background: var(--bg-soft); border: 2px solid var(--line); border-radius: 12px; font-size: 16.5px; font-weight: 600; color: var(--text); text-align: left; transition: all 0.15s; display: flex; justify-content: space-between; align-items: center; }
+.diag-option:hover { border-color: var(--primary); background: var(--primary-bg-soft); color: var(--primary); }
+.diag-option::after { content: '→'; opacity: 0.4; }
+.diag-option:hover::after { opacity: 1; }
+.diag-back { margin-top: 18px; font-size: 13px; color: var(--text-soft); font-weight: 600; cursor: pointer; }
+.diag-back:hover { color: var(--primary); }
+.diag-result { display: none; }
+.diag-result.show { display: block; }
+.diag-result-tag { display: inline-block; padding: 6px 12px; background: var(--primary-bg); color: var(--primary); border-radius: 100px; font-size: 12px; font-weight: 700; margin-bottom: 14px; }
+.diag-result-title { font-size: 25px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; line-height: 1.3; margin-bottom: 16px; }
+.diag-result-detail { padding: 20px; background: var(--bg-soft); border-radius: 12px; margin-bottom: 16px; font-size: 17px; line-height: 1.8; }
+.diag-result-detail strong { color: var(--primary); }
+.diag-result-cta { display: flex; gap: 10px; flex-wrap: wrap; }
+.diag-result-cta .btn { flex: 1; justify-content: center; min-width: 140px; }
+
+/* 검증 기준표 */
+.criteria-table { background: white; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-sm); }
+.cri-row { display: grid; grid-template-columns: 130px repeat(3, 1fr); border-bottom: 1px solid var(--line); }
+.cri-row:last-child { border-bottom: none; }
+.cri-cell { padding: 20px 18px; border-right: 1px solid var(--line); font-size: 18px; line-height: 1.65; }
+.cri-cell:last-child { border-right: none; }
+.cri-cell.head { background: var(--primary); color: white; font-weight: 800; text-align: center; font-size: 20px; letter-spacing: -0.01em; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.cri-cell.head.gold { background: var(--text-mid); }
+.cri-cell.head small { font-weight: 500; opacity: 0.85; font-size: 13px; display: block; margin-top: 2px; }
+.cri-cell.label { background: var(--bg-soft); font-weight: 800; color: var(--black); text-align: center; font-size: 19px; }
+.cri-cell .em { color: var(--primary); font-weight: 800; }
+.cri-cell small { display: block; color: var(--text-soft); font-size: 14px; margin-top: 4px; line-height: 1.55; }
+.cri-cell[data-h]::before { content: none; }
+.cri-hint { display: none; }
+/* 모바일에서도 데스크탑과 동일한 표 레이아웃 유지(가로 스크롤로 처리) */
+@media (max-width: 768px) {
+  .criteria-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .cri-row { min-width: 680px; }
+  .cri-hint { display: block; text-align: center; margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--text-soft); }
+}
+
+/* POSITIONING */
+.positioning-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+@media (max-width: 900px) { .positioning-grid { grid-template-columns: 1fr; gap: 36px; } }
+.pos-visual { background: var(--black); color: white; padding: 36px 30px; border-radius: 20px; position: relative; overflow: hidden; }
+.pos-visual::before { content: ''; position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(0,101,248,0.3), transparent 70%); }
+.pos-item { padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center; }
+.pos-item:last-child { border-bottom: none; }
+.pos-name { font-weight: 700; font-size: 16px; color: white; }
+.pos-desc { font-size: 13px; color: rgba(255,255,255,0.65); margin-top: 3px; }
+.pos-mark { font-size: 11px; padding: 5px 11px; background: var(--primary); color: white; border-radius: 100px; font-weight: 700; }
+
+/* 차별점 */
+.strengths { background: var(--bg-soft); }
+.strength-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.strength-card { background: white; padding: 32px 26px; border-radius: 18px; border: 1px solid var(--line); transition: all 0.25s; }
+.strength-card:hover { transform: translateY(-7px); border-color: var(--primary); box-shadow: var(--shadow-lg); }
+.strength-card:hover .strength-icon { transform: scale(1.08) rotate(-4deg); }
+.strength-icon { transition: transform 0.25s; }
+.strength-icon { width: 52px; height: 52px; background: var(--primary-bg); color: var(--primary); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 800; margin-bottom: 20px; }
+.strength-num { font-size: 12px; color: var(--text-soft); letter-spacing: 0.1em; font-weight: 700; margin-bottom: 8px; }
+.strength-title { font-size: 20px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; line-height: 1.4; margin-bottom: 12px; }
+.strength-desc { font-size: 18.5px; color: var(--text-mid); line-height: 1.8; }
+@media (max-width: 768px) { .strength-grid { grid-template-columns: 1fr; } }
+
+/* 회계사 프로필 */
+.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.team-card { background: white; border: 1px solid var(--line); border-radius: 18px; padding: 30px 26px; text-align: center; transition: all 0.25s; }
+.team-card:hover { border-color: var(--primary); box-shadow: var(--shadow); }
+.team-photo { width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 18px; background: linear-gradient(135deg, var(--primary-bg) 0%, var(--bg-soft) 100%); display: flex; align-items: center; justify-content: center; color: var(--primary); font-size: 34px; font-weight: 800; border: 3px solid var(--primary-bg); }
+.team-name { font-size: 18px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; }
+.team-role { font-size: 13px; color: var(--primary); font-weight: 700; margin: 5px 0 11px; }
+.team-cert { display: inline-block; font-size: 11.5px; color: var(--text-soft); background: var(--bg-soft); padding: 4px 10px; border-radius: 100px; margin-bottom: 14px; font-weight: 600; }
+.team-bio { font-size: 12.5px; color: var(--text-mid); line-height: 1.65; text-align: left; padding-top: 14px; border-top: 1px solid var(--line); }
+.team-placeholder { background: var(--bg-soft); border: 2px dashed var(--line-strong); }
+.team-placeholder .team-photo { background: var(--bg-soft2); color: var(--text-soft); border-color: var(--line); }
+.team-pending-note { text-align: center; margin-top: 18px; font-size: 13px; color: var(--text-soft); }
+@media (max-width: 900px) { .team-grid { grid-template-columns: 1fr; } }
+
+/* 대표 인사말 */
+.greeting-grid { display: grid; grid-template-columns: 300px 1fr; gap: 48px; align-items: center; }
+.greeting-photo { border-radius: 20px; overflow: hidden; background: linear-gradient(135deg, var(--primary-bg) 0%, var(--bg-soft) 100%); aspect-ratio: 1/1; box-shadow: var(--shadow); }
+.greeting-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.greeting-photo.noimg { display: flex; align-items: center; justify-content: center; border: 2px dashed var(--line-strong); }
+.greeting-photo.noimg::after { content: '사진 준비 중'; color: var(--text-soft); font-size: 14px; font-weight: 600; }
+.greeting-text { font-size: 18px; color: var(--text-mid); line-height: 1.9; margin: 14px 0 22px; }
+.greeting-sign { font-size: 20px; font-weight: 800; color: var(--black); }
+.greeting-sign span { font-size: 14px; font-weight: 600; color: var(--primary); margin-left: 8px; }
+@media (max-width: 768px) { .greeting-grid { grid-template-columns: 1fr; gap: 26px; } .greeting-photo { max-width: 240px; margin: 0 auto; } }
+
+/* 팀 단체 배경 밴드 */
+.team-band { position: relative; min-height: 460px; display: flex; align-items: center; padding: 0; background: linear-gradient(90deg, rgba(10,14,26,0.94) 0%, rgba(10,14,26,0.66) 52%, rgba(10,14,26,0.42) 100%), url('team.jpg') center/cover no-repeat; }
+.team-band-inner { color: #fff; padding-top: 70px; padding-bottom: 70px; }
+.team-band-tag { display: inline-block; font-size: 19px; font-weight: 900; color: #9cc3ff; letter-spacing: 0.14em; margin-bottom: 16px; text-transform: uppercase; }
+.team-band-title { font-size: clamp(28px,4.6vw,46px); font-weight: 800; line-height: 1.18; letter-spacing: -0.03em; margin-bottom: 18px; }
+.team-band-desc { font-size: clamp(15px,1.8vw,18px); color: rgba(255,255,255,0.85); max-width: 580px; line-height: 1.7; margin-bottom: 36px; }
+.team-band-stats { display: flex; gap: 48px; flex-wrap: wrap; }
+.tb-num { font-size: clamp(30px,4.2vw,46px); font-weight: 900; letter-spacing: -0.03em; line-height: 1; color: var(--accent); }
+.tb-label { font-size: 13.5px; color: rgba(255,255,255,0.72); margin-top: 9px; font-weight: 500; }
+@media (min-width: 769px) { .team-band { background-attachment: fixed; } }
+@media (max-width: 600px) { .team-band-stats { gap: 28px; } .team-band { min-height: 400px; } }
+/* 오피스 갤러리 */
+.office { background: var(--bg-soft); }
+.office-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.office-card { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); aspect-ratio: 4/3; background: #0a0e1a; }
+.office-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.55s cubic-bezier(0.2,0.7,0.2,1); }
+.office-card:hover img { transform: scale(1.06); }
+.office-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 18px 15px; background: linear-gradient(180deg, transparent, rgba(8,12,22,0.88)); color: #fff; }
+.office-cap-title { font-size: 16px; font-weight: 800; margin-bottom: 3px; }
+.office-cap-desc { font-size: 12.5px; color: rgba(255,255,255,0.82); line-height: 1.45; }
+@media (max-width: 820px) { .office-grid { grid-template-columns: 1fr; } .office-card { aspect-ratio: 16/10; } }
+
+/* SERVICES */
+.services { background: var(--bg-soft); }
+.svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.svc-card { background: white; padding: 34px 30px; border-radius: 18px; border: 1px solid var(--line); transition: all 0.25s; }
+.svc-card:hover { border-color: var(--primary); transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.svc-num { font-size: 11px; color: var(--primary); font-weight: 800; letter-spacing: 0.15em; margin-bottom: 12px; }
+.svc-title { font-size: 21px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; margin-bottom: 10px; }
+.svc-tag { display: inline-block; font-size: 11.5px; background: var(--primary-bg); color: var(--primary); padding: 4px 11px; border-radius: 100px; font-weight: 700; margin-bottom: 14px; }
+.svc-desc { font-size: 18.5px; color: var(--text-mid); line-height: 1.8; margin-bottom: 18px; }
+.svc-list { list-style: none; font-size: 16px; color: var(--text-mid); }
+.svc-list li { padding: 5px 0; padding-left: 18px; position: relative; }
+.svc-list li::before { content: '✓'; position: absolute; left: 0; color: var(--primary); font-weight: 800; }
+@media (max-width: 768px) { .svc-grid { grid-template-columns: 1fr; } }
+
+/* 업종별 탭 */
+.industry-tabs { display: flex; gap: 4px; background: var(--bg-soft); padding: 6px; border-radius: 14px; flex-wrap: wrap; }
+.ind-tab { flex: 1; min-width: 100px; padding: 13px 10px; border-radius: 10px; font-size: 13px; font-weight: 700; color: var(--text-mid); text-align: center; transition: all 0.2s; }
+.ind-tab.active { background: white; color: var(--primary); box-shadow: var(--shadow-sm); }
+.ind-content { margin-top: 22px; background: white; border: 1px solid var(--line); border-radius: 18px; padding: 36px; display: none; }
+.ind-content.active { display: block; }
+.ind-content h3 { font-size: 21px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; margin-bottom: 14px; }
+.ind-content p { font-size: 18px; color: var(--text-mid); line-height: 1.8; margin-bottom: 18px; }
+.ind-features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.ind-feature { padding: 15px 17px; background: var(--bg-soft); border-radius: 12px; border-left: 3px solid var(--primary); }
+.ind-feature-title { font-weight: 700; font-size: 16px; color: var(--black); margin-bottom: 5px; }
+.ind-feature-desc { font-size: 15px; color: var(--text-mid); line-height: 1.65; }
+@media (max-width: 600px) { .ind-content { padding: 26px 22px; } .ind-features { grid-template-columns: 1fr; } }
+
+/* 시스템 가이드 */
+.systems { background: var(--bg-soft); }
+.sys-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.sys-card { background: white; padding: 34px 30px; border-radius: 18px; border: 1px solid var(--line); transition: all 0.25s; }
+.sys-card:hover { border-color: var(--primary); transform: translateY(-5px); box-shadow: var(--shadow); }
+.sys-header { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.sys-logo { width: 52px; height: 52px; background: var(--primary); color: white; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 20px; }
+.sys-logo.alt { background: var(--accent); color: var(--black); }
+.sys-logo.logo-img { background: #fff; border: 1px solid var(--line); padding: 5px; }
+.sys-logo.logo-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.sys-name { font-size: 18px; font-weight: 800; color: var(--black); }
+.sys-tagline { font-size: 13px; color: var(--text-soft); margin-top: 2px; }
+.sys-block { margin-bottom: 18px; }
+.sys-block:last-child { margin-bottom: 0; }
+.sys-block-label { font-size: 11.5px; color: var(--primary); font-weight: 800; letter-spacing: 0.1em; margin-bottom: 8px; }
+.sys-block-content { font-size: 17px; color: var(--text-mid); line-height: 1.75; }
+.sys-block-content ul { list-style: none; }
+.sys-block-content li { padding: 4px 0; padding-left: 16px; position: relative; }
+.sys-block-content li::before { content: '•'; position: absolute; left: 0; color: var(--primary); font-weight: 800; }
+@media (max-width: 768px) { .sys-grid { grid-template-columns: 1fr; } }
+
+/* 프로세스 */
+.process { background: var(--black); color: white; }
+.process .section-title { color: white; }
+.process .section-desc { color: rgba(255,255,255,0.7); }
+.process .section-tag { color: #66a3ff; }
+.proc-steps { display: grid; grid-template-columns: repeat(4, 1fr); position: relative; }
+.proc-steps::before { content: ''; position: absolute; top: 28px; left: 12%; right: 12%; height: 2px; background: linear-gradient(to right, transparent, rgba(0,101,248,0.5), transparent); }
+.proc-step { text-align: center; padding: 0 12px; position: relative; }
+.proc-circle { width: 56px; height: 56px; background: var(--primary); border-radius: 50%; margin: 0 auto 18px; display: flex; align-items: center; justify-content: center; font-size: 21px; font-weight: 900; color: white; position: relative; z-index: 1; box-shadow: 0 8px 24px rgba(0,101,248,0.4); }
+.proc-name { font-size: 16px; font-weight: 800; color: white; margin-bottom: 7px; }
+.proc-detail { font-size: 15px; color: rgba(255,255,255,0.7); line-height: 1.65; }
+@media (max-width: 768px) {
+  /* 한 줄로만 길어지지 않도록 2x2 카드 그리드로 화면을 채움 */
+  .proc-steps { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .proc-steps::before { display: none; }
+  .proc-step { padding: 24px 14px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; }
+  .proc-circle { width: 50px; height: 50px; font-size: 20px; margin: 0 auto 14px; }
+}
+@media (max-width: 360px) {
+  .proc-steps { grid-template-columns: 1fr; }
+}
+
+/* 누적 실적 */
+.record-stat { text-align: center; padding: 64px 20px; background: linear-gradient(135deg, var(--primary-bg) 0%, var(--primary-bg-soft) 100%); border-radius: 24px; margin-bottom: 40px; }
+.record-stat-num { font-size: clamp(72px, 13vw, 130px); font-weight: 900; color: var(--primary); line-height: 1; letter-spacing: -0.05em; }
+.record-stat-num .plus { color: var(--accent); }
+.record-stat-label { font-size: clamp(14px, 1.8vw, 16px); color: var(--text-mid); margin-top: 12px; font-weight: 600; }
+.marquee-wrap { margin: 0 -24px; overflow: hidden; }
+.marquee-row { overflow: hidden; white-space: nowrap; margin-bottom: 12px; }
+.marquee-row:last-child { margin-bottom: 0; }
+.marquee-track { display: inline-flex; gap: 10px; animation: scrollLeft 80s linear infinite; white-space: nowrap; will-change: transform; }
+.marquee-row.reverse .marquee-track { animation: scrollRight 90s linear infinite; }
+@keyframes scrollLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+@keyframes scrollRight { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } }
+.marquee-row:hover .marquee-track { animation-duration: 200s; }
+.rec-item { flex-shrink: 0; padding: 12px 18px; background: white; border: 1px solid var(--line); border-radius: 100px; font-size: 14px; font-weight: 600; color: var(--text); display: inline-flex; align-items: center; gap: 9px; }
+.rec-cat { font-size: 10.5px; color: var(--primary); background: var(--primary-bg); padding: 3px 9px; border-radius: 100px; font-weight: 800; }
+.rec-note { margin-top: 28px; text-align: center; font-size: 12.5px; color: var(--text-soft); }
+
+/* 케이스 */
+.cases { background: var(--bg-soft); }
+.case-grid { display: flex; flex-direction: column; gap: 16px; }
+.case-card { background: white; border-radius: 18px; border: 1px solid var(--line); overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; transition: all 0.25s; }
+.case-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--line-strong); }
+.case-meta { padding: 22px 26px 0; grid-column: 1/-1; }
+.case-tag { display: inline-block; font-size: 11px; background: var(--primary-bg); color: var(--primary); padding: 4px 10px; border-radius: 100px; font-weight: 800; margin-bottom: 10px; }
+.case-title { font-size: 17px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; margin-bottom: 4px; }
+.case-sub { font-size: 13.5px; color: var(--text-soft); margin-bottom: 18px; }
+.case-half { padding: 22px 26px; border-right: 1px solid var(--line); }
+.case-half:last-child { border-right: none; }
+.case-half.before { background: var(--danger-bg); }
+.case-half.after { background: var(--success-bg); }
+.case-half-label { font-size: 11px; font-weight: 800; letter-spacing: 0.1em; margin-bottom: 9px; }
+.case-half.before .case-half-label { color: var(--danger); }
+.case-half.after .case-half-label { color: var(--success); }
+.case-half-content { font-size: 17px; color: var(--text); line-height: 1.7; }
+.case-half-content strong { font-weight: 800; }
+.case-half.before .case-half-content strong { color: var(--danger); }
+.case-half.after .case-half-content strong { color: var(--success); }
+@media (max-width: 768px) {
+  .case-card { grid-template-columns: 1fr; }
+  .case-half { border-right: none; border-bottom: 1px solid var(--line); }
+  .case-half:last-child { border-bottom: none; }
+}
+
+/* 법령 */
+.reg-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.reg-card { background: white; padding: 26px; border-radius: 16px; border: 1px solid var(--line); border-left: 4px solid var(--primary); transition: all 0.2s; }
+.reg-card { transition: all 0.22s; }
+.reg-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); border-left-width: 6px; }
+.reg-cite { font-size: 12px; color: var(--primary); font-weight: 800; margin-bottom: 9px; }
+.reg-title { font-size: 15.5px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; margin-bottom: 9px; }
+.reg-content { font-size: 18px; color: var(--text-mid); line-height: 1.8; margin-bottom: 11px; }
+.reg-content strong { color: var(--black); font-weight: 700; }
+.reg-practice { padding: 12px 16px; background: var(--primary-bg-soft); border-radius: 10px; font-size: 15px; color: var(--primary-dark); line-height: 1.7; }
+.reg-practice b { color: var(--primary); font-weight: 800; }
+@media (max-width: 768px) { .reg-grid { grid-template-columns: 1fr; } }
+
+/* FAQ */
+.faq { background: var(--bg-soft); }
+.faq-list { max-width: 840px; margin: 0 auto; }
+.faq-item { background: white; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; transition: all 0.2s; overflow: hidden; }
+.faq-item.open { border-color: var(--primary); box-shadow: var(--shadow); }
+.faq-q { padding: 22px 22px; font-size: 19px; font-weight: 700; color: var(--black); display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
+.faq-q:hover { color: var(--primary); }
+.faq-icon { width: 26px; height: 26px; background: var(--primary-bg); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; flex-shrink: 0; margin-left: 14px; transition: transform 0.2s; }
+.faq-item.open .faq-icon { transform: rotate(45deg); background: var(--primary); color: white; }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; padding: 0 22px; }
+.faq-item.open .faq-a { max-height: 500px; padding: 0 22px 22px; }
+.faq-a-content { font-size: 18.5px; color: var(--text-mid); line-height: 1.9; padding-top: 12px; border-top: 1px solid var(--line); }
+.faq-a-content strong { color: var(--black); }
+
+/* 용어 사전 */
+.glossary { background: var(--bg-soft); }
+.gloss-list { max-width: 840px; margin: 0 auto; }
+.gloss-item { background: white; border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; transition: all 0.2s; overflow: hidden; }
+.gloss-item.open { border-color: var(--primary); box-shadow: var(--shadow); }
+.gloss-q { width: 100%; text-align: left; font-family: inherit; background: none; padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; gap: 14px; }
+.gloss-q:hover .gloss-term { color: var(--primary); }
+.gloss-term { font-size: 19px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; margin: 0; line-height: 1.4; }
+.gloss-icon { width: 26px; height: 26px; background: var(--primary-bg); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; flex-shrink: 0; transition: transform 0.2s; }
+.gloss-item.open .gloss-icon { transform: rotate(45deg); background: var(--primary); color: white; }
+.gloss-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; padding: 0 22px; }
+.gloss-item.open .gloss-a { max-height: 400px; padding: 0 22px 22px; }
+.gloss-a-content { font-size: 18px; color: var(--text-mid); line-height: 1.85; padding-top: 12px; border-top: 1px solid var(--line); }
+.gloss-a-content strong { color: var(--black); }
+@media (max-width: 600px) { .gloss-term { font-size: 17px; } .gloss-a-content { font-size: 16.5px; } }
+
+/* QUOTE */
+.quote { background: var(--black); color: white; position: relative; overflow: hidden; }
+.quote::before { content: ''; position: absolute; top: 40%; left: 8%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(0,101,248,0.15), transparent 70%); }
+.quote .section-title { color: white; }
+.quote .section-desc { color: rgba(255,255,255,0.7); }
+.quote .section-tag { color: var(--accent); }
+.quote-form { max-width: 700px; margin: 0 auto; background: white; color: var(--text); border-radius: 20px; padding: 44px; box-shadow: 0 24px 60px rgba(0,0,0,0.3); position: relative; }
+@media (max-width: 600px) { .quote-form { padding: 30px 22px; border-radius: 16px; } }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.form-group { display: flex; flex-direction: column; }
+.form-group.full { grid-column: 1/-1; }
+.form-label { font-size: 15px; font-weight: 700; color: var(--text-mid); margin-bottom: 7px; }
+.form-label .req { color: var(--primary); }
+.form-input, .form-select, .form-textarea { padding: 15px 16px; border: 1.5px solid var(--line); border-radius: 10px; font-size: 17px; font-family: inherit; color: var(--text); background: white; transition: border-color 0.2s; }
+.form-input:focus, .form-select:focus, .form-textarea:focus { outline: none; border-color: var(--primary); }
+.form-textarea { resize: vertical; min-height: 90px; font-family: inherit; }
+.form-submit { width: 100%; background: var(--primary); color: white; padding: 17px; font-weight: 800; font-size: 16px; border-radius: 12px; margin-top: 6px; transition: all 0.2s; font-family: inherit; }
+.form-submit:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.form-note { text-align: center; color: var(--text-soft); font-size: 13px; margin-top: 14px; }
+.form-consent { display: flex; align-items: flex-start; gap: 10px; margin: 4px 0 10px; font-size: 14.5px; color: var(--text-mid); line-height: 1.6; }
+.form-consent input[type="checkbox"] { width: 20px; height: 20px; margin-top: 2px; flex-shrink: 0; accent-color: var(--primary); cursor: pointer; }
+.form-consent a { color: var(--primary); font-weight: 700; text-decoration: underline; }
+.form-consent .req { color: var(--primary); }
+@media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } }
+
+/* 자료실 / 다운로드 */
+.downloads { background: var(--bg-soft); }
+.dl-group { margin-bottom: 34px; }
+.dl-group:last-of-type { margin-bottom: 0; }
+.dl-group-title { width: 100%; font-family: inherit; background: none; text-align: left; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 18px; font-weight: 800; color: var(--black); letter-spacing: -0.02em; padding: 4px 2px 14px; border-bottom: 2px solid var(--line); transition: color 0.2s; }
+.dl-group-title:hover { color: var(--primary); }
+.dl-toggle { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--primary-bg); color: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 19px; font-weight: 800; transition: transform 0.25s, background 0.2s, color 0.2s; }
+.dl-group.open .dl-toggle { transform: rotate(45deg); background: var(--primary); color: #fff; }
+.dl-body-wrap { max-height: 0; overflow: hidden; transition: max-height 0.45s ease; }
+.dl-group.open .dl-body-wrap { max-height: 2400px; }
+.dl-links { margin-top: 14px; font-size: 14px; color: var(--text-soft); display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+.dl-links a { color: var(--primary); font-weight: 700; }
+.dl-links a:hover { text-decoration: underline; }
+.dl-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 16px; }
+.dl-card { display: flex; align-items: center; gap: 16px; background: white; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; transition: all 0.2s; }
+.dl-card:hover { border-color: var(--primary); box-shadow: var(--shadow); transform: translateY(-2px); }
+.dl-ico { flex-shrink: 0; width: 46px; height: 46px; border-radius: 10px; background: var(--danger-bg); color: var(--danger); font-size: 12px; font-weight: 900; display: flex; align-items: center; justify-content: center; letter-spacing: 0.04em; }
+.dl-body { flex: 1; min-width: 0; }
+.dl-title { font-size: 16.5px; font-weight: 700; color: var(--black); line-height: 1.45; margin-bottom: 4px; }
+.dl-meta { font-size: 13.5px; color: var(--text-soft); }
+.dl-arr { flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%; background: var(--primary-bg); color: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800; transition: all 0.2s; }
+.dl-card:hover .dl-arr { background: var(--primary); color: white; }
+.dl-note { margin-top: 28px; font-size: 13px; color: var(--text-soft); line-height: 1.7; text-align: center; }
+.dl-note a { color: var(--primary); font-weight: 700; }
+@media (max-width: 768px) { .dl-grid { grid-template-columns: 1fr; } }
+
+/* 스크롤 진행바 */
+.scroll-progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; background: transparent; z-index: 200; }
+.scroll-progress-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--primary), var(--accent)); box-shadow: 0 0 8px rgba(0,101,248,0.5); transition: width 0.08s linear; }
+
+/* 버튼 물결(ripple) */
+.btn, .nav-cta, .form-submit, .float-btn { position: relative; overflow: hidden; }
+.ripple { position: absolute; border-radius: 50%; transform: scale(0); background: currentColor; opacity: 0.3; pointer-events: none; animation: rippleAnim 0.6s ease-out; }
+@keyframes rippleAnim { to { transform: scale(2.6); opacity: 0; } }
+
+/* 본사 홈페이지 CTA 밴드 */
+.mainsite-cta { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: #fff; }
+.ms-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+.ms-title { font-size: clamp(20px,3vw,27px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; margin-bottom: 10px; }
+.ms-title span { color: var(--accent); }
+.ms-desc { font-size: 15px; color: rgba(255,255,255,0.88); line-height: 1.7; max-width: 640px; }
+.ms-btn { flex-shrink: 0; background: #fff; color: var(--primary); padding: 16px 28px; border-radius: 12px; font-weight: 800; font-size: 15.5px; transition: all 0.2s; white-space: nowrap; }
+.ms-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(0,0,0,0.28); }
+@media (max-width: 700px) { .ms-inner { flex-direction: column; align-items: flex-start; } }
+
+/* 인사말 홈페이지 버튼 */
+.greeting-btn { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; background: var(--primary); color: #fff; padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 15px; transition: all 0.2s; }
+.greeting-btn:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+
+/* 접기/펴기(사례 등) */
+.collapse-btn { display: inline-flex; align-items: center; gap: 8px; margin: 4px auto 0; background: var(--primary-bg); color: var(--primary); font-weight: 700; font-size: 15px; padding: 12px 24px; border-radius: 100px; transition: all 0.2s; font-family: inherit; }
+.collapse-btn:hover { background: var(--primary); color: #fff; }
+.cb-ico { transition: transform 0.3s; font-size: 13px; }
+.collapse-btn.open .cb-ico { transform: rotate(180deg); }
+.collapse-wrap { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+.collapse-wrap.open { max-height: 6000px; }
+
+/* 플로팅 홈페이지 버튼 */
+.float-btn.site { background: var(--accent); color: var(--black); }
+
+/* 다크 섹션 그라데이션 드리프트 */
+@keyframes glowDrift { 0% { transform: translate(0,0) scale(1); opacity: 0.8; } 50% { transform: translate(38px,26px) scale(1.22); opacity: 1; } 100% { transform: translate(0,0) scale(1); opacity: 0.8; } }
+.hero::before { animation: glowDrift 16s ease-in-out infinite; }
+.diagnose::before { animation: glowDrift 13s ease-in-out infinite; }
+.quote::before { animation: glowDrift 18s ease-in-out infinite; }
+.pos-visual::before { animation: glowDrift 12s ease-in-out infinite; }
+
+/* 마퀴 스크롤 가속 */
+.marquee-fast .marquee-track { animation-duration: 26s !important; }
+.marquee-fast .marquee-row.reverse .marquee-track { animation-duration: 30s !important; }
+
+@media (prefers-reduced-motion: reduce) { .hero::before, .diagnose::before, .quote::before, .pos-visual::before, .ripple { animation: none !important; } }
+
+/* FOOTER */
+.footer { background: var(--black); color: rgba(255,255,255,0.7); padding: 56px 0 28px; border-top: 1px solid rgba(255,255,255,0.1); }
+.footer-inner { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 44px; }
+.footer-brand .brand-name { color: white; }
+.footer-brand .brand-sub { color: rgba(255,255,255,0.5); }
+.footer-slogan { font-size: 13px; color: var(--primary); font-weight: 700; margin-top: 10px; }
+.footer-info { font-size: 14px; line-height: 2; margin-top: 16px; }
+.footer-info strong { color: var(--primary); font-weight: 700; }
+.footer h4 { color: white; font-size: 14px; font-weight: 700; margin-bottom: 13px; }
+.footer ul { list-style: none; font-size: 14px; line-height: 2.1; }
+.footer-bottom { margin-top: 44px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center; font-size: 12px; color: rgba(255,255,255,0.4); }
+@media (max-width: 768px) { .footer-inner { grid-template-columns: 1fr; gap: 28px; } }
+
+/* FLOATING */
+.floating { position: fixed; right: 20px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 10px; z-index: 90; }
+.float-btn { padding: 13px 20px; background: var(--primary); color: white; font-weight: 700; font-size: 14px; border-radius: 100px; box-shadow: 0 8px 24px rgba(0,101,248,0.35); display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.2s; }
+.float-btn:hover { transform: translateY(-2px); }
+.float-btn.kakao { background: #FEE500; color: #191919; }
+.float-btn.phone { background: white; color: var(--primary); border: 1.5px solid var(--primary); }
+
+/* 모바일 가독성 개선 */
+@media (max-width: 600px) {
+  body { font-size: 18px; line-height: 1.78; }
+  .section-desc { font-size: 17.5px; line-height: 1.75; }
+  .hero-sub { line-height: 1.7; }
+  .section-title { line-height: 1.3; }
+  .strength-desc, .svc-desc, .ind-content p, .reg-content, .faq-a-content, .greeting-text, .sys-block-content { font-size: 17px; line-height: 1.78; }
+  .strength-card { padding: 28px 22px; }
+  .svc-card { padding: 28px 22px; }
+  .sys-card { padding: 28px 22px; }
+  .reg-card { padding: 22px 20px; }
+  .faq-q { font-size: 17px; padding: 20px 18px; }
+  .faq-a { padding: 0 18px; }
+  .faq-item.open .faq-a { padding: 0 18px 20px; }
+  .diag-question { font-size: 20px; }
+  .diag-option { font-size: 16px; }
+}
+
+/* 모바일 하단 고정 CTA 바 */
+.mobile-cta { display: none; }
+@media (max-width: 768px) {
+  /* 모바일·태블릿에서는 세로 플로팅(버튼이 가로로 길어 본문을 가림) 대신 하단 고정 바만 노출 */
+  .floating { display: none; }
+  .mobile-cta { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(10,14,26,0.10); padding-bottom: env(safe-area-inset-bottom, 0); }
+  .mcta { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 9px 4px 10px; font-size: 11.5px; font-weight: 800; color: var(--text-mid); border-right: 1px solid var(--line); line-height: 1.2; text-align: center; }
+  .mcta:last-child { border-right: none; }
+  .mcta .mcta-ico { font-size: 19px; line-height: 1; }
+  .mcta.quote { background: var(--primary); color: #fff; }
+  .mcta.kakao { background: #FEE500; color: #191919; }
+  body { padding-bottom: 72px; }
+}
+/* ===== preview: dynamic visuals ===== */
+section{position:relative}
+.deco{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.deco i{position:absolute;display:block;opacity:.0;transition:opacity 1.2s;will-change:transform}
+.deco.on i{opacity:1}
+.deco .d-ring{border:2px solid rgba(0,101,248,.14);border-radius:50%}
+.deco .d-sq{border:2px solid rgba(0,101,248,.12);border-radius:14px}
+.deco .d-tri{width:0!important;height:0!important;border-left:34px solid transparent;border-right:34px solid transparent;border-bottom:58px solid rgba(251,191,36,.18)}
+.deco .d-dots{background-image:radial-gradient(rgba(0,101,248,.22) 2px,transparent 2.5px);background-size:16px 16px}
+.deco .d-blob{border-radius:50%;background:radial-gradient(circle,rgba(0,101,248,.10),transparent 70%)}
+.process .deco .d-ring,.process .deco .d-sq{border-color:rgba(102,163,255,.18)}
+.process .deco .d-dots{background-image:radial-gradient(rgba(102,163,255,.25) 2px,transparent 2.5px)}
+section>.container{position:relative;z-index:1}
+@keyframes dFloat{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(var(--dx,14px),var(--dy,-18px)) rotate(var(--dr,25deg))}}
+
+/* criteria ruler */
+.cr-ruler{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 40px 46px;box-shadow:var(--shadow)}
+.cr-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:104px}
+.cr-lbl{font-size:16px;font-weight:700;color:var(--text-soft)}
+.cr-amt{font-size:34px;font-weight:900;color:var(--primary);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.cr-track{position:relative;height:18px}
+.cr-rail{position:absolute;inset:0;border-radius:99px;background:var(--bg-soft2)}
+.cr-fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:99px;background:linear-gradient(90deg,#66a3ff,var(--primary) 55%,#0040b0)}
+.cr-knob{position:absolute;top:50%;left:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#fff;border:5px solid var(--primary);box-shadow:0 6px 18px rgba(0,101,248,.35);pointer-events:none}
+.cr-knob::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid rgba(0,101,248,.25);animation:crPulse 1.8s infinite}
+@keyframes crPulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.25);opacity:0}}
+.cr-track input{position:absolute;left:-17px;right:-17px;top:-16px;width:calc(100% + 34px);height:50px;opacity:0;cursor:grab;margin:0}
+.cr-flag{position:absolute;bottom:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.cr-flag i{order:2;width:3px;height:30px;background:var(--line-strong);transition:background .3s}
+.cr-flag span{order:1;display:block;text-align:center;padding:8px 12px;border-radius:12px;background:var(--bg-soft);border:1px solid var(--line);transition:all .35s cubic-bezier(.3,1.6,.5,1);white-space:nowrap}
+.cr-flag b{display:block;font-size:14px;color:var(--text-mid);line-height:1.3}
+.cr-flag small{display:block;font-size:11.5px;color:var(--text-soft);line-height:1.3}
+.cr-flag.on span{background:var(--primary);border-color:var(--primary);transform:translateY(-8px) scale(1.06);box-shadow:0 10px 24px rgba(0,101,248,.3)}
+.cr-flag.on b,.cr-flag.on small{color:#fff}
+.cr-flag.on i{background:var(--primary)}
+.cr-flag.f-aud.on span{background:var(--black);border-color:var(--black)}
+.cr-flag.f-aud.on i{background:var(--black)}
+.cr-ticks{position:relative;height:22px;margin-top:14px}
+.cr-ticks span{position:absolute;transform:translateX(-50%);font-size:13px;font-weight:700;color:var(--text-soft);white-space:nowrap}
+.cr-ticks span:first-child{transform:none}.cr-ticks span:last-child{transform:translateX(-100%)}
+.cr-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.cr-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.cr-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.cr-card::before{content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;background:var(--primary-bg-soft)}
+.cr-card.c-loc::before{border-radius:28px;transform:rotate(25deg);background:#fff7e0}
+.cr-card.c-etc::before{background:var(--bg-soft2);clip-path:polygon(50% 0,100% 100%,0 100%);border-radius:0}
+.cr-ico{position:relative;width:46px;height:46px;border-radius:14px;background:var(--primary);display:grid;place-items:center;margin-bottom:14px}
+.cr-ico i{width:18px;height:18px;border:3px solid #fff;border-radius:50%}
+.c-loc .cr-ico{background:var(--accent)}.c-loc .cr-ico i{border-radius:4px;transform:rotate(45deg)}
+.c-etc .cr-ico{background:var(--black)}.c-etc .cr-ico i{border:0;width:0;height:0;border-left:10px solid transparent;border-right:10px solid transparent;border-bottom:17px solid #fff;border-radius:0}
+.cr-card h3{position:relative;font-size:19px;font-weight:800;margin:0 0 14px;line-height:1.35}
+.cr-card dl{position:relative;margin:0;display:grid;grid-template-columns:76px 1fr;gap:9px 10px}
+.cr-card dt{font-size:13px;font-weight:700;color:var(--text-soft);padding-top:2px}
+.cr-card dd{margin:0;font-size:15px;line-height:1.55;color:var(--text)}
+.cr-card em{font-style:normal;font-weight:800;color:var(--primary)}
+.cr-card small{display:block;font-size:12.5px;color:var(--text-soft);line-height:1.5;margin-top:3px}
+.cr-note{margin:18px 0 0;padding:16px 20px;border-radius:14px;background:var(--black);color:#fff;font-size:15.5px;line-height:1.6}
+.cr-note b{display:inline-block;margin-right:10px;padding:2px 10px;border-radius:99px;background:var(--accent);color:var(--black);font-size:13px}
+.cr-note strong{color:#9cc4ff}
+
+/* process cycle */
+.pc-wrap{position:relative;width:min(880px,100%);height:690px;margin:0 auto}
+.pc-ring{position:absolute;left:50%;top:50%;width:400px;height:400px;transform:translate(-50%,-50%)}
+.pc-bg{fill:none;stroke:rgba(255,255,255,.1);stroke-width:10}
+.pc-prog{fill:none;stroke:url(#none);stroke:var(--primary);stroke-width:10;stroke-linecap:round;stroke-dasharray:942.5;stroke-dashoffset:942.5;transform:rotate(-180deg);transform-origin:200px 200px;transition:stroke-dashoffset 1.1s cubic-bezier(.6,0,.3,1);filter:drop-shadow(0 0 8px rgba(0,101,248,.8))}
+.pc-in{fill:none;stroke:rgba(255,255,255,.08);stroke-width:1.5;stroke-dasharray:4 8;animation:pcSpin 40s linear infinite;transform-origin:200px 200px}
+.pc-tickg line{stroke:rgba(255,255,255,.18);stroke-width:2}
+@keyframes pcSpin{to{transform:rotate(360deg)}}
+.pc-dot{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(0,101,248,.45),0 0 24px #66a3ff;transition:transform 1.1s cubic-bezier(.6,0,.3,1)}
+.pc-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;color:#fff}
+.pc-center small{display:block;font-size:13px;letter-spacing:.2em;color:#66a3ff;font-weight:800}
+.pc-center b{display:block;font-size:84px;line-height:1;font-weight:900;letter-spacing:-.04em}
+.pc-center span{display:block;font-size:18px;font-weight:700;margin-top:6px;color:rgba(255,255,255,.85)}
+.pc-node{position:absolute;width:210px;text-align:center;padding:16px 14px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);transition:all .5s;opacity:.55;cursor:pointer}
+.pc-node.on{opacity:1;background:var(--primary);border-color:var(--primary);transform:scale(1.07);box-shadow:0 16px 40px rgba(0,101,248,.45)}
+.pc-node.p1{left:50%;top:0;margin-left:-105px}
+.pc-node.p2{right:0;top:50%;margin-top:-62px}
+.pc-node.p3{left:50%;bottom:0;margin-left:-105px}
+.pc-node.p4{left:0;top:50%;margin-top:-62px}
+.pc-num{width:34px;height:34px;margin:0 auto 6px;border-radius:50%;border:2px solid rgba(255,255,255,.6);display:grid;place-items:center;font-weight:900;font-size:15px;color:#fff}
+.pc-name{font-size:18px;font-weight:800;color:#fff}
+.pc-detail{font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.75);margin-top:4px}
+.pc-node.on .pc-detail{color:#fff}
+
+/* industry hex tabs */
+.industry-tabs{background:none!important;padding:10px 0 26px!important;gap:12px!important;justify-content:center;flex-wrap:wrap}
+.ind-tab{flex:0 0 150px!important;min-width:0!important;height:136px;padding:0 16px!important;border-radius:0!important;clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%);background:var(--bg-soft2)!important;color:var(--text-mid)!important;font-size:15px!important;line-height:1.35;display:flex;align-items:center;justify-content:center;transition:transform .35s cubic-bezier(.3,1.5,.5,1),background .3s,color .3s!important;animation:hexBob 4s ease-in-out infinite;box-shadow:none!important}
+.ind-tab:nth-child(2n){margin-top:56px;animation-delay:-2s}
+.ind-tab:hover{transform:scale(1.08) rotate(-4deg)}
+.ind-tab.active{background:linear-gradient(140deg,#3d8bff,var(--primary) 50%,#0040b0)!important;color:#fff!important;transform:scale(1.12)}
+@keyframes hexBob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.ind-content.active{animation:indIn .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes indIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.ind-feature{position:relative;border-left:0!important;padding-left:46px!important}
+.ind-feature::before{content:"";position:absolute;left:16px;top:19px;width:16px;height:16px;border-radius:5px;background:var(--primary);transform:rotate(45deg)}
+.ind-feature:nth-child(2)::before{border-radius:50%;background:var(--accent);transform:none}
+.ind-feature:nth-child(3)::before{border-radius:0;background:none;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:16px solid var(--black);transform:none}
+.ind-feature:nth-child(4)::before{border-radius:50%;background:none;border:3px solid var(--primary);transform:none}
+
+@media (max-width:900px){
+  .cr-ruler{padding:24px 18px 40px}.cr-top{margin-bottom:96px;flex-direction:column;gap:2px}.cr-amt{font-size:28px}
+  .cr-flag span{padding:6px 8px}.cr-flag b{font-size:12px}.cr-flag small{display:none}
+  .cr-flag.f-nat{bottom:26px}.cr-flag.f-loc i{height:58px}.cr-flag.f-aud i{height:30px}
+  .cr-cards{grid-template-columns:1fr}
+  .pc-wrap{height:auto;display:grid;gap:12px;padding-top:330px}
+  .pc-ring{top:0;width:300px;height:300px;transform:translateX(-50%)}
+  .pc-center{top:150px}.pc-center b{font-size:64px}
+  .pc-dot{display:none}
+  .pc-node{position:relative;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;margin:0!important;width:auto;text-align:left;display:grid;grid-template-columns:40px 1fr;column-gap:12px;align-items:center}
+  .pc-num{grid-row:span 2;margin:0}.pc-node.on{transform:none}
+  .ind-tab{flex-basis:104px!important;height:94px;font-size:12.5px!important;padding:0 10px!important}
+  .ind-tab:nth-child(2n){margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){.deco i,.ind-tab,.pc-in{animation:none!important}}
+
+</style>
+
+<!-- 구조화 데이터: LegalService · BreadcrumbList · FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LegalService",
+      "@id": "https://beyondcpa.github.io/subsidy/#legalservice",
+      "name": "보조금 사업비 정산 전문 센터",
+      "description": "국고·지방보조금, 위탁사업비, R&D 과제 정산 검증 및 보조사업자 회계감사 전문. 삼일회계법인 감사본부 출신 공인회계사.",
+      "url": "https://beyondcpa.github.io/subsidy/",
+      "telephone": "+82-10-9691-0177",
+      "email": "woody@beyondcpa.co.kr",
+      "image": "https://beyondcpa.github.io/subsidy/team.jpg",
+      "areaServed": "KR",
+      "priceRange": "￦￦",
+      "parentOrganization": { "@type": "Organization", "name": "비욘드택스", "url": "https://www.beyondcpa.co.kr" },
+      "serviceType": ["보조금 사업비 정산 검증", "보조사업자 회계감사", "R&D 과제 정산 검증"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "비욘드택스", "item": "https://www.beyondcpa.co.kr" },
+        { "@type": "ListItem", "position": 2, "name": "보조금 사업비 정산 전문 센터", "item": "https://beyondcpa.github.io/subsidy/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "정산 검증은 어떻게 의뢰하나요?", "acceptedAnswer": { "@type": "Answer", "text": "하단 견적 문의 폼, 카카오톡 채널, 또는 전화(010-9691-0177)로 연락 주시면 담당 회계사가 직접 상담 후 진행합니다." } },
+        { "@type": "Question", "name": "제출 기한을 놓치면 어떻게 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "기한 경과 시 발주처는 환수, 향후 사업 참여 제한 등 제재를 취할 수 있습니다. 기한이 임박했다면 신속히 연락 주시기 바랍니다." } },
+        { "@type": "Question", "name": "국고와 지방보조금은 무엇이 다른가요?", "acceptedAnswer": { "@type": "Answer", "text": "국고는 보조금법 §27 적용·보조사업 건별 1억 이상·e나라도움, 지방은 지방보조금법 §17 적용·보조사업 건별 3억 이상·보탬e. 근거 법령·기준·시스템이 모두 다릅니다." } },
+        { "@type": "Question", "name": "환수가 발생하는 가장 흔한 원인은?", "acceptedAnswer": { "@type": "Answer", "text": "①적격증빙 누락(3만원 초과 거래), ②목적 외 사용, ③인건비 안분 오류, ④사업계획 변경 미보고, ⑤집행 한도 초과가 대표적입니다." } },
+        { "@type": "Question", "name": "정산 검증과 회계감사는 어떻게 다른가요?", "acceptedAnswer": { "@type": "Answer", "text": "정산 검증은 보조사업 건별(추가·변경 교부분 합산) 1억(국고)/3억(지방) 기준의 사업비 검증이고, 회계감사는 사업자가 받은 보조금 전체 총액 10억 이상일 때 적용되는 기관 재무제표 감사입니다. 의무 기준·범위·결과물이 다릅니다." } },
+        { "@type": "Question", "name": "지방보조금 3억 미만이면 검증 안 해도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "법정 의무는 보조사업 건별 3억 이상이지만, 발주 지자체가 자체 지침으로 더 낮은 금액부터 검증을 요구하는 경우가 많습니다." } },
+        { "@type": "Question", "name": "추가 교부분도 검증 대상에 포함되나요?", "acceptedAnswer": { "@type": "Answer", "text": "예. 보조사업 건별 기준이므로 같은 사업의 추가·변경 교부분을 모두 합산해 의무 여부를 판단합니다." } },
+        { "@type": "Question", "name": "R&D 정산은 일반 보조금과 다른가요?", "acceptedAnswer": { "@type": "Answer", "text": "예. 직접비·간접비 구분, 연구원 인건비 산정, 연구장비비 처리 등 특수 규정이 적용되며 NTIS 등 별도 시스템도 사용합니다." } },
+        { "@type": "Question", "name": "적격증빙으로 인정 안 되는 사례는?", "acceptedAnswer": { "@type": "Answer", "text": "3만원 초과 거래의 간이영수증, 사업 목적과 무관한 거래, 사업기간 외 거래 등이 대표적입니다." } },
+        { "@type": "Question", "name": "검증 소요 기간은 얼마인가요?", "acceptedAnswer": { "@type": "Answer", "text": "사업 규모·복잡도에 따라 다르지만 일반적으로 수임 후 1주일~4주. 자료 제출이 빠르면 더 단축됩니다." } },
+        { "@type": "Question", "name": "전국 어디서나 의뢰 가능한가요?", "acceptedAnswer": { "@type": "Answer", "text": "예. 자료 송수신은 전국 비대면 처리되어 전국 어디서나 의뢰 가능합니다." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- 스크롤 진행바 -->
+<div class="scroll-progress"><div class="scroll-progress-bar" id="scrollBar"></div></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <div class="brand-mark">B</div>
+      <div>
+        <div class="brand-name brand-name-lg">보조금 사업비 정산 전문 센터</div>
+        <div class="brand-firm">비욘드택스(신정회계법인) 공인회계사 그룹</div>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <a href="#downloads" class="nav-link">자료실</a>
+      <a href="https://www.beyondcpa.co.kr" target="_blank" rel="noopener" class="nav-home">홈페이지</a>
+      <a href="#quote" class="nav-cta">빠른 견적문의 →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero has-video">
+  <video class="bg-video" autoplay muted loop playsinline preload="auto">
+    <source src="hero-bg.mp4" type="video/mp4">
+  </video>
+  <div class="bg-video-overlay"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+    <div class="hero-badge">비욘드택스(신정회계법인) 소속 · 삼일 감사본부 출신 공인회계사</div>
+    <h1>보조금 정산 검증, <span class="hl-cost">합리적인 비용</span>으로<br><span>환수 없이</span> 정확하게.</h1>
+    <p class="hero-lead">보조금 전문 <span class="hl-cpa">회계법인 소속 공인회계사</span>가 직접 검증합니다.</p>
+    <p class="hero-sub">
+      국고·지방보조금, 위탁사업비, R&D 과제 정산 검증 전문.<br>
+      <span class="hl-cpa">삼일회계법인 감사본부 출신 공인회계사</span>가 <span class="hl-cost">합리적인 비용</span>으로 독립적·객관적으로 검증해, 정산보고서의 정확성과 신뢰성을 확보해 드립니다.
+    </p>
+    <div class="hero-ctas">
+      <a href="#quote" class="btn btn-primary">빠른 견적문의 →</a>
+      <a href="#" onclick="openKakao(event)" class="btn btn-kakao js-kakao">💬 카톡문의</a>
+      <a href="tel:01096910177" class="btn btn-ghost">☏ 010-9691-0177</a>
+    </div>
+    </div>
+    <div class="hero-photo-card reveal">
+      <img src="강의5.jpg" alt="보조금 정산 검증 강의 현장" loading="lazy" decoding="async">
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num"><span class="accent" data-count="500">500</span>+</div><div class="stat-label">누적 검증 완료 사업</div></div>
+      <div><div class="stat-num"><span data-count="2">2</span>시간</div><div class="stat-label">평균 견적 회신 · 최대 24시간</div></div>
+      <div><div class="stat-num sm">삼일회계법인</div><div class="stat-label">감사본부 출신 회계사로만 구성</div></div>
+      <div><div class="stat-num sm">모든 부처</div><div class="stat-label">응대 가능 · 중앙·지자체·공공기관</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 결정촉진 블록 -->
+<section class="urgent">
+  <div class="container">
+    <h2 class="urgent-head">이런 경우, 지금 바로 문의하세요</h2>
+    <div class="urgent-grid">
+      <div class="urgent-card"><div class="uc-no">1</div><div class="uc-txt">정산·실적보고 마감이 1개월 이내로 임박했다</div></div>
+      <div class="urgent-card"><div class="uc-no">2</div><div class="uc-txt">발주처(부처·지자체)가 검증보고서 제출을 요구했다</div></div>
+      <div class="urgent-card"><div class="uc-no">3</div><div class="uc-txt">보조사업비가 국고 1억 / 지방 3억을 초과한다</div></div>
+      <div class="urgent-card"><div class="uc-no">4</div><div class="uc-txt">환수·감액·소명자료 통보를 받았다</div></div>
+    </div>
+    <div class="urgent-cta">
+      <a href="#quote" class="btn btn-primary">빠른 견적문의 →</a>
+      <span class="urgent-note">24시간 내 회신</span>
+    </div>
+  </div>
+</section>
+
+<!-- 자가진단 -->
+<section class="diagnose">
+  <video class="bg-video" muted loop playsinline preload="none">
+    <source src="stats-bg.mp4" type="video/mp4">
+  </video>
+  <div class="bg-video-overlay"></div>
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">SELF-DIAGNOSIS</div>
+      <h2 class="section-title">우리 사업, 정산 검증 의무 대상인가?</h2>
+      <p class="section-desc">4개 질문에 답하면 검증 의무 여부를 즉시 확인할 수 있습니다.</p>
+    </div>
+    <div class="diag-card">
+      <div class="diag-progress">
+        <div class="diag-progress-bar" id="bar1"></div>
+        <div class="diag-progress-bar" id="bar2"></div>
+        <div class="diag-progress-bar" id="bar3"></div>
+        <div class="diag-progress-bar" id="bar4"></div>
+      </div>
+      <div id="diagSteps">
+        <div class="diag-step" data-step="1">
+          <div class="diag-step-label">STEP 1 / 4</div>
+          <div class="diag-question">받으신 보조금은 어떤 종류인가요?</div>
+          <div class="diag-options">
+            <button class="diag-option" onclick="diagAnswer(1,'국고')">국고보조금 (중앙부처)</button>
+            <button class="diag-option" onclick="diagAnswer(1,'지방')">지방보조금 (지자체)</button>
+            <button class="diag-option" onclick="diagAnswer(1,'위탁')">위탁사업비</button>
+            <button class="diag-option" onclick="diagAnswer(1,'RND')">R&D / 연구개발과제</button>
+          </div>
+        </div>
+        <div class="diag-step" data-step="2" style="display:none">
+          <div class="diag-step-label">STEP 2 / 4</div>
+          <div class="diag-question">보조사업비 총액은 얼마인가요?</div>
+          <div class="diag-options">
+            <button class="diag-option" onclick="diagAnswer(2,'1억미만')">1억 원 미만</button>
+            <button class="diag-option" onclick="diagAnswer(2,'1~3억')">1억 ~ 3억 원</button>
+            <button class="diag-option" onclick="diagAnswer(2,'3~10억')">3억 ~ 10억 원</button>
+            <button class="diag-option" onclick="diagAnswer(2,'10억이상')">10억 원 이상</button>
+          </div>
+          <div class="diag-back" onclick="diagBack()">← 이전 질문</div>
+        </div>
+        <div class="diag-step" data-step="3" style="display:none">
+          <div class="diag-step-label">STEP 3 / 4</div>
+          <div class="diag-question">사업 종료일이 언제쯤인가요?</div>
+          <div class="diag-options">
+            <button class="diag-option" onclick="diagAnswer(3,'1개월이내')">1개월 이내 (긴급)</button>
+            <button class="diag-option" onclick="diagAnswer(3,'1~3개월')">1 ~ 3개월 이내</button>
+            <button class="diag-option" onclick="diagAnswer(3,'3개월이후')">3개월 이후</button>
+            <button class="diag-option" onclick="diagAnswer(3,'미정')">아직 미정</button>
+          </div>
+          <div class="diag-back" onclick="diagBack()">← 이전 질문</div>
+        </div>
+        <div class="diag-step" data-step="4" style="display:none">
+          <div class="diag-step-label">STEP 4 / 4</div>
+          <div class="diag-question">사용 시스템은 무엇인가요?</div>
+          <div class="diag-options">
+            <button class="diag-option" onclick="diagAnswer(4,'e나라도움')">e나라도움</button>
+            <button class="diag-option" onclick="diagAnswer(4,'보탬e')">보탬e</button>
+            <button class="diag-option" onclick="diagAnswer(4,'둘다')">둘 다 사용</button>
+            <button class="diag-option" onclick="diagAnswer(4,'기타')">기타 / 모름</button>
+          </div>
+          <div class="diag-back" onclick="diagBack()">← 이전 질문</div>
+        </div>
+        <div class="diag-result" id="diagResult">
+          <div class="diag-result-tag" id="resultTag">진단 완료</div>
+          <div class="diag-result-title" id="resultTitle">검증 의무 대상입니다.</div>
+          <div class="diag-result-detail" id="resultDetail"></div>
+          <div class="diag-result-cta">
+            <a href="#quote" class="btn btn-primary">빠른 견적문의</a>
+            <button onclick="diagReset()" class="btn btn-ghost">다시 진단하기</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 검증 기준표 (국고 vs 지방) -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">CRITERIA</div>
+      <h2 class="section-title">국고보조금과 지방보조금, 기준이 다릅니다</h2>
+      <p class="section-desc">정산 검증은 국고·지방보조금의 근거 법령·금액 기준·관리 시스템이 모두 다릅니다. 우리 사업의 기준을 확인하세요.</p>
+    </div>
+    <div class="cr-ruler" id="crRuler">
+  <div class="cr-top"><span class="cr-lbl">보조사업비 규모를 움직여 보세요</span><b class="cr-amt" id="crAmt">0원</b></div>
+  <div class="cr-track" id="crTrack">
+    <div class="cr-rail"></div><div class="cr-fill" id="crFill"></div>
+    <div class="cr-flag f-nat" data-v="1" style="left:18%"><i></i><span><b>국고 검증 필수</b><small>건별 1억 원 이상</small></span></div>
+    <div class="cr-flag f-loc" data-v="3" style="left:42%"><i></i><span><b>지방 검증 필수</b><small>건별 3억 원 이상</small></span></div>
+    <div class="cr-flag f-aud" data-v="10" style="left:85%"><i></i><span><b>회계감사 의무</b><small>연간 수령 총액 10억 원 이상</small></span></div>
+    <div class="cr-knob" id="crKnob"></div>
+    <input type="range" min="0" max="100" step="0.2" value="0" id="crRange" aria-label="보조사업비 규모">
+  </div>
+  <div class="cr-ticks"><span style="left:0">0</span><span style="left:18%">1억</span><span style="left:42%">3억</span><span style="left:85%">10억</span><span style="left:100%">12억+</span></div>
+</div>
+<div class="cr-cards">
+  <div class="cr-card c-nat"><div class="cr-ico"><i></i></div><h3>국고보조금</h3>
+    <dl><dt>근거 법령</dt><dd>보조금 관리에 관한 법률 <em>§27</em></dd>
+    <dt>검증 기준</dt><dd>보조사업 <em>건별 1억 원 이상 필수</em><small>같은 사업의 추가·변경 교부분 합산 / 필요시 이하 금액도 검증대상</small></dd>
+    <dt>관리 시스템</dt><dd><em>e나라도움</em></dd>
+    <dt>제출 기한</dt><dd>실적보고 사유 발생일로부터 <em>2개월</em></dd></dl></div>
+  <div class="cr-card c-loc"><div class="cr-ico"><i></i></div><h3>지방보조금</h3>
+    <dl><dt>근거 법령</dt><dd>지방보조금 관리에 관한 법률 <em>§17</em></dd>
+    <dt>검증 기준</dt><dd>보조사업 <em>건별 3억 원 이상 필수</em><small>같은 사업의 추가·변경 교부분 합산 / 필요시 이하 금액도 검증대상</small></dd>
+    <dt>관리 시스템</dt><dd><em>보탬e</em></dd>
+    <dt>제출 기한</dt><dd>실적보고 사유 발생일로부터 <em>2개월</em></dd></dl></div>
+  <div class="cr-card c-etc"><div class="cr-ico"><i></i></div><h3>민간위탁, 각종 재단 및 사단, R&amp;D 등</h3>
+    <dl><dt>근거 법령</dt><dd>협약/개별 법령 등 상위기관 요구시</dd>
+    <dt>검증 기준</dt><dd>금액 기준 없음<small>원천이 국고·지방보조금이거나 상위기관 요구 시 <em>필수</em></small></dd>
+    <dt>관리 시스템</dt><dd>NTIS 등</dd>
+    <dt>제출 기한</dt><dd>과제 종료 후 별도 정산</dd></dl></div>
+</div>
+<p class="cr-note"><b>회계감사</b> 사업자가 받은 <strong>보조금 전체 총액(연간 수령) 10억 원 이상</strong> 기관은 회계감사 의무 별도 적용</p>
+  </div>
+</section>
+
+<!-- POSITIONING (Audit by 하나) -->
+<section>
+  <div class="container">
+    <div class="positioning-grid">
+      <div>
+        <div class="section-tag">삼일 출신 전문팀</div>
+        <h2 class="section-title">독립적·객관적 시각으로 <span style="color:var(--primary)">정확성과 신뢰성</span>을 확보합니다.</h2>
+        <p class="section-desc">
+          각종 규정 및 회계 기준을 준수하며, 보조금 정산보고서의 정확성과 신뢰성을 확보합니다.
+          국내 최대 규모 <strong>삼일회계법인 감사 본부 출신 고연차 공인회계사</strong>로 구성된 전문팀이
+          보조금 사업비 정산 검증을 직접 수행하며, <span class="hl-cost">합리적인 비용</span>으로 제공합니다.
+        </p>
+      </div>
+      <div class="pos-visual">
+        <div class="pos-item"><div><div class="pos-name">e나라도움</div><div class="pos-desc">국고보조금 통합관리시스템</div></div><div class="pos-mark">전담</div></div>
+        <div class="pos-item"><div><div class="pos-name">보탬e</div><div class="pos-desc">지방보조금 관리시스템</div></div><div class="pos-mark">전담</div></div>
+        <div class="pos-item"><div><div class="pos-name">NTIS</div><div class="pos-desc">R&D 과제 정산</div></div><div class="pos-mark">전담</div></div>
+        <div class="pos-item"><div><div class="pos-name">부처·지자체 정산지침</div><div class="pos-desc">사업별 맞춤 적용</div></div><div class="pos-mark">전담</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 차별점 (이미지 기반) -->
+<section class="strengths">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">WHY BEYOND TAX</div>
+      <h2 class="section-title">젊고 역동적인 보조금 정산 검증 회계감사 전문팀</h2>
+    </div>
+    <div class="strength-grid">
+      <div class="strength-card">
+        <div class="strength-icon">三</div>
+        <div class="strength-num">01 · 최고 연차 구성</div>
+        <div class="strength-title">전원 삼일 감사본부 출신</div>
+        <div class="strength-desc">국내 최대 규모 <strong>삼일회계법인 감사본부 출신 회계사로만 구성</strong>. 실무 총책임자(In-charge) 경험 다수의 중견 연차 이상 전문팀.</div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-icon">✓</div>
+        <div class="strength-num">02 · 풍부한 감사 경험</div>
+        <div class="strength-title">투명하고 공정한 인증</div>
+        <div class="strength-desc">인터뷰·기본자료와 다른 원천 정보의 일관성, <strong>감사 증거의 신뢰성</strong>을 충분하고 적합하게 검증해 투명하고 공정한 감사를 수행합니다.</div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-icon">▦</div>
+        <div class="strength-num">03 · 데이터 분석 역량</div>
+        <div class="strength-title">FDD·최신 감사 기법</div>
+        <div class="strength-desc">재무실사(FDD) 경험 다수. <strong>Power Query·Power Pivot 대용량 데이터 분석</strong>으로 전표 신뢰성·완전성을 효율적으로 검토합니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 팀 단체 배경 밴드 -->
+<section class="team-band">
+  <div class="container team-band-inner">
+    <div class="team-band-tag">OUR TEAM</div>
+    <h2 class="team-band-title">규모 있는 전문팀이<br>직접 검증합니다</h2>
+    <p class="team-band-desc">5년차 이하 스탭 중심의 타 법인과 달리, 삼일 감사본부 출신 고연차 회계사로 구성된 팀이 In-charge로 직접 실무를 수행합니다.</p>
+    <div class="team-band-stats">
+      <div class="tb-stat"><div class="tb-num"><span data-count="200">200</span>+</div><div class="tb-label">연간 정산 검증 수행</div></div>
+      <div class="tb-stat"><div class="tb-num"><span data-count="100">100</span>%</div><div class="tb-label">삼일 감사본부 출신 CPA</div></div>
+      <div class="tb-stat"><div class="tb-num">Manager↑</div><div class="tb-label">고연차가 직접 수행</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 오피스 갤러리 -->
+<section class="office">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">OUR OFFICE</div>
+      <h2 class="section-title">우리 업무 공간을 소개합니다</h2>
+      <p class="section-desc">비대면 서류 검토를 상주하는 사무실에서 수행합니다.</p>
+    </div>
+    <div class="office-grid">
+      <div class="office-card reveal">
+        <img src="KakaoTalk_20260202_094030089_21.jpg" alt="회계사 집무실 – 고층 오피스 업무 공간" loading="lazy" decoding="async">
+        <div class="office-cap"><div class="office-cap-title">회계사 집무실</div><div class="office-cap-desc">담당 회계사가 직접 정산 검증 실무를 수행하는 업무 공간</div></div>
+      </div>
+      <div class="office-card reveal">
+        <img src="KakaoTalk_20260202_094030089_22.jpg" alt="방문 상담 라운지" loading="lazy" decoding="async">
+        <div class="office-cap"><div class="office-cap-title">상담 라운지</div><div class="office-cap-desc">편안한 공간에서 진행하는 1:1 대면 견적·상담</div></div>
+      </div>
+      <div class="office-card reveal">
+        <img src="KakaoTalk_20260202_095021674_23.jpg" alt="사무실 전경 – 실제 업무 현장" loading="lazy" decoding="async">
+        <div class="office-cap"><div class="office-cap-title">사무실 전경</div><div class="office-cap-desc">정산 검증이 이뤄지는 실제 업무 현장</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 인사말 (※ 회계사 프로필 3인 섹션은 추후 추가 예정) -->
+<section>
+  <div class="container">
+    <div class="greeting-grid">
+      <div class="greeting-photo">
+        <img src="expert.jpg" alt="보조금 사업비 정산 담당 공인회계사" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('noimg');this.remove();">
+      </div>
+      <div class="greeting-body">
+        <div class="section-tag">인사말</div>
+        <h2 class="section-title">정산, 그 이상의 신뢰를 드립니다.</h2>
+        <p class="greeting-text">보조금 정산 검증은 단순한 서류 검토가 아니라, 보조금이 사업 목적에 맞게 정확히 집행되었는지를 독립적·객관적으로 확인하는 과정입니다. 삼일회계법인 감사본부 출신 공인회계사로 구성된 전문팀이 풍부한 정산 검증 경험과 시스템 이해를 바탕으로, <span class="hl-cost">합리적인 비용</span>으로 귀 기관이 환수 위험 없이 정산을 마무리할 수 있도록 끝까지 함께하겠습니다.</p>
+        <div class="greeting-sign">보조금 사업비 정산 담당 <span>공인회계사</span></div>
+        <a class="greeting-btn" href="https://www.beyondcpa.co.kr" target="_blank" rel="noopener">비욘드택스 홈페이지 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES (2개) -->
+<section class="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">SERVICES</div>
+      <h2 class="section-title">두 가지 핵심 서비스</h2>
+      <p class="section-desc">보조금 사업비 정산 검증과 보조사업자 회계감사를 <span class="hl-cost">합리적인 비용</span>으로 수행합니다.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-num">SERVICE 01</div>
+        <div class="svc-title">보조금 사업비 정산 검증</div>
+        <div class="svc-tag">보조금법 · 지방보조금법</div>
+        <div class="svc-desc">정부 지원금·연구개발비 등 특정 보조금의 사용 후 정산이 필요한 경우, 사용내역을 구분하고 근거에 따른 비용 인정을 공인회계사가 검증합니다.</div>
+        <ul class="svc-list">
+          <li>보조사업 건별 국고 1억 이상 / 지방 3억 이상 (추가·변경 교부분 합산)</li>
+          <li>그 외 지원기관에서 요구하는 경우</li>
+          <li>증빙 적격성·집행 적정성 검토 후 검증보고서 발급</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <div class="svc-num">SERVICE 02</div>
+        <div class="svc-title">보조사업자 회계감사</div>
+        <div class="svc-tag">연간 총액 10억 이상</div>
+        <div class="svc-desc">보조금법·지방보조금법에 따른 보조사업자 대상 회계감사. 연간 수령 보조금 총액 기준 의무 대상에 대해 회계감사를 수행합니다.</div>
+        <ul class="svc-list">
+          <li>국고·지방보조금 연간 총액 10억 이상 대상</li>
+          <li>법 개정 추진으로 대상 10억 → 3억 확대 예정</li>
+          <li>재무제표 회계감사·감사보고서 발급</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 업종별 -->
+<section>
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">BY INDUSTRY</div>
+      <h2 class="section-title">업종별 특화 정산 검증</h2>
+      <p class="section-desc">업종마다 회계처리·증빙 요건이 다릅니다. 분야별 전문 대응을 제공합니다.</p>
+    </div>
+    <div class="industry-tabs">
+      <button class="ind-tab active" onclick="showIndustry('foundation')">문화·복지재단</button>
+      <button class="ind-tab" onclick="showIndustry('welfare')">사회복지법인</button>
+      <button class="ind-tab" onclick="showIndustry('rnd')">R&D·연구과제</button>
+      <button class="ind-tab" onclick="showIndustry('assoc')">협회·연합회</button>
+      <button class="ind-tab" onclick="showIndustry('startup')">청년창업·소상공인</button>
+    </div>
+    <div class="ind-content active" id="ind-foundation">
+      <h3>문화재단·복지재단 보조사업 정산 검증</h3>
+      <p>지자체 출연·민간 위탁 사업이 혼재되는 재단 특성상, 사업별 회계분리와 인건비 안분이 핵심입니다.</p>
+      <div class="ind-features">
+        <div class="ind-feature"><div class="ind-feature-title">사업별 회계 분리</div><div class="ind-feature-desc">다수 보조사업 간 인건비·운영비 안분 기준</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">고유목적사업 처리</div><div class="ind-feature-desc">보조사업 외 자체 사업과의 구분 회계</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">기부금·자체수입 검토</div><div class="ind-feature-desc">보조금과 기타 재원의 매칭·검증</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">위탁사업 정산</div><div class="ind-feature-desc">지자체 위탁 사업 별도 정산 대응</div></div>
+      </div>
+    </div>
+    <div class="ind-content" id="ind-welfare">
+      <h3>사회복지법인 보조사업 정산 검증</h3>
+      <p>사회복지법인 회계규정과 보조금 정산규정이 동시 적용됩니다. 시설별 회계 분리와 인건비 처리가 핵심 검증 포인트입니다.</p>
+      <div class="ind-features">
+        <div class="ind-feature"><div class="ind-feature-title">시설·법인회계 구분</div><div class="ind-feature-desc">사회복지법인 회계규정 적용 검증</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">종사자 인건비 검증</div><div class="ind-feature-desc">지급기준·4대보험·퇴직금 적정성</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">시설운영비 점검</div><div class="ind-feature-desc">시설별 보조금 산정·집행 적정성</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">목적 외 사용 검토</div><div class="ind-feature-desc">사업비 항목별 정밀 검증</div></div>
+      </div>
+    </div>
+    <div class="ind-content" id="ind-rnd">
+      <h3>R&D · 연구개발과제 정산 검증</h3>
+      <p>R&D 정산은 일반 보조금과 회계처리·증빙 요건이 다릅니다. 직접비·간접비 구분, 연구원 인건비 산정 등 특수 규정 적용이 필수입니다.</p>
+      <div class="ind-features">
+        <div class="ind-feature"><div class="ind-feature-title">직접비·간접비 검증</div><div class="ind-feature-desc">간접비 산정 기준·한도 적정성</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">연구원 인건비</div><div class="ind-feature-desc">참여율·단가·증빙 적정성</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">연구재료·장비비</div><div class="ind-feature-desc">구매 적정성·자산 관리 검증</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">NTIS 정산 대응</div><div class="ind-feature-desc">통합관리 시스템 입력·증빙</div></div>
+      </div>
+    </div>
+    <div class="ind-content" id="ind-assoc">
+      <h3>협회·연합회 보조사업 정산 검증</h3>
+      <p>회원 사업과 보조금 사업이 혼재되는 협회 특성상, 사업별 구분 회계와 수입금 매칭 검증이 핵심입니다.</p>
+      <div class="ind-features">
+        <div class="ind-feature"><div class="ind-feature-title">사업별 회계 구분</div><div class="ind-feature-desc">보조·자체·회원사업 분리</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">회의비·행사비</div><div class="ind-feature-desc">참석자·집행기준 적정성</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">외부 위탁비</div><div class="ind-feature-desc">용역·연구 위탁 적정성</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">국제교류 사업</div><div class="ind-feature-desc">외화 환산·여비 규정 적용</div></div>
+      </div>
+    </div>
+    <div class="ind-content" id="ind-startup">
+      <h3>청년창업 · 소상공인 보조사업 정산 검증</h3>
+      <p>창업자·소상공인은 회계 인프라가 약해 증빙 부적격이 자주 발생합니다. 적격증빙 요건을 정확히 안내해 환수 위험을 줄입니다.</p>
+      <div class="ind-features">
+        <div class="ind-feature"><div class="ind-feature-title">적격증빙 안내</div><div class="ind-feature-desc">3만원 초과 거래·세금계산서 요건</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">사업주 인건비</div><div class="ind-feature-desc">대표자 인건비 포함 여부 검토</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">광고선전비·교육비</div><div class="ind-feature-desc">목적 부합성·증빙 적정성</div></div>
+        <div class="ind-feature"><div class="ind-feature-title">소진공 대응</div><div class="ind-feature-desc">소상공인시장진흥공단 정산 실무</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 시스템 가이드 -->
+<section class="systems">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">SYSTEM EXPERT</div>
+      <h2 class="section-title">e나라도움 · 보탬e 전담</h2>
+      <p class="section-desc">국고는 e나라도움, 지방은 보탬e. 두 시스템 모두 실무 전담 대응합니다.</p>
+    </div>
+    <div class="sys-grid">
+      <div class="sys-card">
+        <div class="sys-header"><div class="sys-logo logo-img"><img src="enaradoum.png" alt="e나라도움" loading="lazy" decoding="async"></div><div><div class="sys-name">e나라도움</div><div class="sys-tagline">국고보조금 통합관리시스템</div></div></div>
+        <div class="sys-block"><div class="sys-block-label">시스템 개요</div><div class="sys-block-content">중앙부처 국고보조사업의 교부·집행·정산을 통합 관리. 모든 국고보조사업은 e나라도움을 통한 처리가 원칙입니다.</div></div>
+        <div class="sys-block"><div class="sys-block-label">자주 발생 오류</div><div class="sys-block-content"><ul><li>증빙 첨부 누락·형식 오류</li><li>집행내역·증빙 금액 불일치</li><li>사업비 변경 보고 누락</li></ul></div></div>
+        <div class="sys-block"><div class="sys-block-label">우리의 대응</div><div class="sys-block-content">정산 검증 과정에서 시스템 입력·증빙 정합성을 일괄 확인하고, 오류 발견 시 보완 방향을 안내합니다.</div></div>
+      </div>
+      <div class="sys-card">
+        <div class="sys-header"><div class="sys-logo logo-img"><img src="boteme.png" alt="보탬e" loading="lazy" decoding="async"></div><div><div class="sys-name">보탬e</div><div class="sys-tagline">지방보조금 관리시스템</div></div></div>
+        <div class="sys-block"><div class="sys-block-label">시스템 개요</div><div class="sys-block-content">광역·기초 지자체 지방보조사업의 교부·집행·정산 관리. 지방보조금은 보탬e를 통한 처리가 원칙입니다.</div></div>
+        <div class="sys-block"><div class="sys-block-label">자주 발생 오류</div><div class="sys-block-content"><ul><li>지자체별 세부 지침 미숙지</li><li>집행 시기·항목별 한도 위반</li><li>정산보고서 양식 오류</li></ul></div></div>
+        <div class="sys-block"><div class="sys-block-label">우리의 대응</div><div class="sys-block-content">발주 지자체별 정산지침을 검토하고, 검증 시점에 시스템 정합성을 확인해 정확한 정산을 완수합니다.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 프로세스 (4단계) -->
+<section class="process">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">PROCESS</div>
+      <h2 class="section-title">4단계 검증 프로세스</h2>
+      <p class="section-desc">수임부터 사후관리까지 정해진 절차로 일관된 품질을 보장합니다.</p>
+    </div>
+    <div class="pc-wrap" id="pcWrap">
+  <svg class="pc-ring" viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="150" class="pc-bg"/>
+    <circle cx="200" cy="200" r="150" class="pc-prog" id="pcProg"/>
+    <circle cx="200" cy="200" r="118" class="pc-in"/>
+    <g class="pc-tickg"><line x1="200" y1="36" x2="200" y2="46" transform="rotate(0 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(15 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(30 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(45 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(60 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(75 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(90 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(105 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(120 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(135 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(150 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(165 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(180 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(195 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(210 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(225 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(240 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(255 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(270 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(285 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(300 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(315 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(330 200 200)"/><line x1="200" y1="36" x2="200" y2="46" transform="rotate(345 200 200)"/></g>
+  </svg>
+  <div class="pc-dot" id="pcDot"></div>
+  <div class="pc-center"><small>STEP</small><b id="pcNum">1</b><span id="pcName">상담·견적</span></div>
+  <div class="pc-node p1" data-i="0"><div class="pc-num">1</div><div class="pc-name">상담·견적</div><div class="pc-detail">사업 개요 확인<br>24시간 내 견적 회신</div></div><div class="pc-node p2" data-i="1"><div class="pc-num">2</div><div class="pc-name">수임·자료안내</div><div class="pc-detail">증빙 자료 목록<br>제출 양식 배포</div></div><div class="pc-node p3" data-i="2"><div class="pc-num">3</div><div class="pc-name">정산 검증</div><div class="pc-detail">증빙 적격성 검토<br>검증보고서 발급</div></div><div class="pc-node p4" data-i="3"><div class="pc-num">4</div><div class="pc-name">사후 관리</div><div class="pc-detail">부처 질의 대응<br>소명자료 지원</div></div>
+</div>
+  </div>
+</section>
+
+<!-- 누적 실적 -->
+<section>
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">TRACK RECORD</div>
+      <h2 class="section-title">다양한 부처, 지자체의 보조금 정산 검증 수행</h2>
+      <p class="section-desc">중앙부처 산하 공단·진흥원부터 광역·기초 지자체, 공공기관 산하 재단, R&D 사업까지.</p>
+    </div>
+    <div class="record-stat">
+      <div class="record-stat-num"><span data-count="500">500</span><span class="plus">+</span></div>
+      <div class="record-stat-label">누적 검증 완료 사업 · 보조금 · 위탁사업 · R&D</div>
+    </div>
+    <div class="marquee-wrap">
+      <div class="marquee-row">
+        <div class="marquee-track">
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>산하 진흥공단 디지털전환</div>
+          <div class="rec-item"><span class="rec-cat">광역시</span>산업진흥원 보조사업</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>EV 충전 인프라 구축</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>마을공동체 활성화</div>
+          <div class="rec-item"><span class="rec-cat">R&D</span>출연연 산업기술 과제</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역시 산하 문화재단</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>소상공인 디지털 컨설팅</div>
+          <div class="rec-item"><span class="rec-cat">광역도</span>관광콘텐츠 개발 보조</div>
+          <div class="rec-item"><span class="rec-cat">협회</span>협동조합 디지털전환</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>소상공인 경영안정</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>K-콘텐츠 해외진출</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역지자체 청소년재단</div>
+          <div class="rec-item"><span class="rec-cat">R&D</span>중소기업기술혁신개발</div>
+          <div class="rec-item"><span class="rec-cat">광역시</span>청년 일자리 창출</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>도시재생 뉴딜</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>산하 진흥공단 디지털전환</div>
+          <div class="rec-item"><span class="rec-cat">광역시</span>산업진흥원 보조사업</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>EV 충전 인프라 구축</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>마을공동체 활성화</div>
+          <div class="rec-item"><span class="rec-cat">R&D</span>출연연 산업기술 과제</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역시 산하 문화재단</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>소상공인 디지털 컨설팅</div>
+          <div class="rec-item"><span class="rec-cat">광역도</span>관광콘텐츠 개발 보조</div>
+          <div class="rec-item"><span class="rec-cat">협회</span>협동조합 디지털전환</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>소상공인 경영안정</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>K-콘텐츠 해외진출</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역지자체 청소년재단</div>
+          <div class="rec-item"><span class="rec-cat">R&D</span>중소기업기술혁신개발</div>
+          <div class="rec-item"><span class="rec-cat">광역시</span>청년 일자리 창출</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>도시재생 뉴딜</div>
+        </div>
+      </div>
+      <div class="marquee-row reverse">
+        <div class="marquee-track">
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>K-디자인 진흥 보조</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역시 산하 복지재단</div>
+          <div class="rec-item"><span class="rec-cat">광역도</span>중부권 도시재생</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>청년문화 활성화</div>
+          <div class="rec-item"><span class="rec-cat">R&D</span>산학협력 산학연계</div>
+          <div class="rec-item"><span class="rec-cat">기타</span>사회복지법인 통합돌봄</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>스마트공장 보급·확산</div>
+          <div class="rec-item"><span class="rec-cat">광역시</span>그린뉴딜 보조사업</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역시 의료재단</div>
+          <div class="rec-item"><span class="rec-cat">협회</span>회원사 R&D 컨소시엄</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>교육문화 보조사업</div>
+          <div class="rec-item"><span class="rec-cat">기타</span>비영리단체 환경교육</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>출연연 연구개발 정산</div>
+          <div class="rec-item"><span class="rec-cat">광역도</span>관광기반시설 조성</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>시민복지 보조사업</div>
+          <div class="rec-item"><span class="rec-cat">기타</span>학술재단 학술연구지원</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>국가직무능력 직업훈련</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역시 사회서비스원</div>
+          <div class="rec-item"><span class="rec-cat">R&D</span>중기부 창업도약패키지</div>
+          <div class="rec-item"><span class="rec-cat">기타</span>사회적협동조합</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>K-디자인 진흥 보조</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역시 산하 복지재단</div>
+          <div class="rec-item"><span class="rec-cat">광역도</span>중부권 도시재생</div>
+          <div class="rec-item"><span class="rec-cat">기초시군구</span>청년문화 활성화</div>
+          <div class="rec-item"><span class="rec-cat">R&D</span>산학협력 산학연계</div>
+          <div class="rec-item"><span class="rec-cat">기타</span>사회복지법인 통합돌봄</div>
+          <div class="rec-item"><span class="rec-cat">중앙부처</span>스마트공장 보급·확산</div>
+          <div class="rec-item"><span class="rec-cat">광역시</span>그린뉴딜 보조사업</div>
+          <div class="rec-item"><span class="rec-cat">공공재단</span>광역시 의료재단</div>
+          <div class="rec-item"><span class="rec-cat">협회</span>회원사 R&D 컨소시엄</div>
+        </div>
+      </div>
+    </div>
+    <p class="rec-note">※ 발주처와의 비밀유지 약속에 따라 실제 기관명은 익명화 처리되었습니다.</p>
+  </div>
+</section>
+
+<!-- 법령 -->
+<section>
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">REGULATIONS</div>
+      <h2 class="section-title">보조금 사업비 정산 검증의 법적 근거</h2>
+      <p class="section-desc">정산 검증은 임의 절차가 아닌 법령상 의무입니다.</p>
+      <button class="collapse-btn" onclick="toggleCollapse(this)" data-open-label="법적 근거 접기" data-close-label="법적 근거 펼쳐보기" aria-expanded="false"><span class="cb-label">법적 근거 펼쳐보기</span> <span class="cb-ico">▾</span></button>
+    </div>
+    <div class="collapse-wrap">
+    <div class="reg-grid">
+      <div class="reg-card">
+        <div class="reg-cite">보조금 관리에 관한 법률 §27</div>
+        <div class="reg-title">국고보조금 검증 의무</div>
+        <div class="reg-content">개별 보조사업 <strong>건별 1억 원 이상</strong>은 정산보고서에 대한 공인회계사·회계법인 검증을 받아야 합니다.</div>
+        <div class="reg-practice"><b>실무:</b> 사업 건별 기준이며 같은 사업의 추가·변경 교부분은 합산합니다. (사업자가 받은 전체 보조금 총액이 아니라 해당 사업 단위로 판단) 의무 누락 시 환수 사유.</div>
+      </div>
+      <div class="reg-card">
+        <div class="reg-cite">지방보조금 관리에 관한 법률 §17</div>
+        <div class="reg-title">지방보조금 검증 의무</div>
+        <div class="reg-content">개별 지방보조사업 <strong>건별 3억 원 이상</strong>은 정산보고서에 대한 검증이 의무화되어 있습니다.</div>
+        <div class="reg-practice"><b>실무:</b> 사업 건별 기준(추가·변경 교부분 합산)이며, 지자체별 자체 지침으로 더 낮은 금액부터 요구하기도 합니다. 발주처별 가이드 별도 확인.</div>
+      </div>
+      <div class="reg-card">
+        <div class="reg-cite">보조금법 시행령</div>
+        <div class="reg-title">제출 기한</div>
+        <div class="reg-content">정산보고서는 <strong>실적보고 사유 발생일로부터 2개월 이내</strong> 제출.</div>
+        <div class="reg-practice"><b>실무:</b> 기한 경과 시 환수·제재 위험. 사업 종료 직후 수임 권장.</div>
+      </div>
+      <div class="reg-card">
+        <div class="reg-cite">보조금법 시행령</div>
+        <div class="reg-title">재무제표에 대한 회계감사 의무</div>
+        <div class="reg-content">사업자가 받은 <strong>보조금 전체 총액(연간 수령) 10억 원 이상</strong> 기관은 회계감사 의무 별도 적용.</div>
+        <div class="reg-practice"><b>실무:</b> 사업 건별 검증(1억/3억)과 달리, 한 사업자가 받은 보조금 전체를 합산한 기준입니다. 법 개정 추진으로 대상이 10억 → 3억까지 확대 예정.</div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- 자료실 / 다운로드 -->
+<section class="downloads" id="downloads">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">DOWNLOAD</div>
+      <h2 class="section-title">보조금 정산 자료실 · 양식 다운로드</h2>
+      <p class="section-desc">정산보고서·검증보고서 작성에 필요한 <strong>최신 법령 지침과 별지 서식</strong></p>
+    </div>
+
+    <div class="dl-group">
+      <button class="dl-group-title" onclick="toggleDl(this)" aria-expanded="false">📘 법령 · 지침 (정부 공고 전문)<span class="dl-toggle">+</span></button>
+      <div class="dl-body-wrap">
+      <div class="dl-grid">
+        <a class="dl-card" href="자료실/작성지침_실적정산보고서_2026.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">보조사업 실적보고서 및 정산보고서 작성지침</div><div class="dl-meta">기획예산처공고 제2026-51호 · 2026.3.4 시행</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+        <a class="dl-card" href="자료실/검증지침_정산보고서_2024.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">보조사업 정산보고서 검증지침</div><div class="dl-meta">기획재정부공고 제2024-228호 · 2024.10.22 시행</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+      </div>
+      <div class="dl-links">🔗 국가법령정보센터 원문 보기:
+        <a href="https://www.law.go.kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EB%B3%B4%EC%A1%B0%EC%82%AC%EC%97%85%EC%8B%A4%EC%A0%81%EB%B3%B4%EA%B3%A0%EC%84%9C%EB%B0%8F%EC%A0%95%EC%82%B0%EB%B3%B4%EA%B3%A0%EC%84%9C%EC%9E%91%EC%84%B1%EC%A7%80%EC%B9%A8" target="_blank" rel="noopener">정산(작성)지침 →</a>
+        <a href="https://www.law.go.kr/admRulLsInfoP.do?admRulId=2100349&amp;efYd=0" target="_blank" rel="noopener">검증지침 →</a>
+      </div>
+      </div>
+    </div>
+
+    <div class="dl-group">
+      <button class="dl-group-title" onclick="toggleDl(this)" aria-expanded="false">📝 정산·실적보고서 작성 서식 (작성지침 별지)<span class="dl-toggle">+</span></button>
+      <div class="dl-body-wrap">
+      <div class="dl-grid">
+        <a class="dl-card" href="자료실/별지1_보조사업_실적보고서.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[별지 1호] 보조사업 실적보고서</div><div class="dl-meta">사업수행 목표·성과 보고 서식</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+        <a class="dl-card" href="자료실/별지2_보조사업_정산보고서.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[별지 2호] 보조사업 정산보고서</div><div class="dl-meta">재원별 경비 명세 계산서</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+        <a class="dl-card" href="자료실/별지3_보조비목별_총괄명세서.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[별지 3호] 보조비목별 총괄명세서</div><div class="dl-meta">비목별 집행 총괄</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+        <a class="dl-card" href="자료실/별지4_보조비목별_일자별_집행내역.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[별지 4호] 보조비목별 일자별 집행내역</div><div class="dl-meta">일자별 집행 명세</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+        <a class="dl-card" href="자료실/별표1_보조비목_보조세목별_산정기준.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[별표 1] 보조비목·보조세목별 산정기준</div><div class="dl-meta">인건비·운영비 등 비목 분류 기준</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+      </div>
+      </div>
+    </div>
+
+    <div class="dl-group">
+      <button class="dl-group-title" onclick="toggleDl(this)" aria-expanded="false">🔍 검증보고서 서식 (검증지침 별지)<span class="dl-toggle">+</span></button>
+      <div class="dl-body-wrap">
+      <div class="dl-grid">
+        <a class="dl-card" href="자료실/검증_별지1_검증보고서.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[검증 별지 1호] 정산보고서에 대한 검증보고서</div><div class="dl-meta">검증보고서 표준양식</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+        <a class="dl-card" href="자료실/검증_별지2_검증결과.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[검증 별지 2호] 정산보고서 검증결과</div><div class="dl-meta">검증결과 부속서류</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+        <a class="dl-card" href="자료실/검증_별지3_불인정금액_내역.pdf" download>
+          <div class="dl-ico">PDF</div>
+          <div class="dl-body"><div class="dl-title">[검증 별지 3호] 보조비목별 불인정금액 내역</div><div class="dl-meta">불인정금액 산출 명세</div></div>
+          <div class="dl-arr">↓</div>
+        </a>
+      </div>
+      </div>
+    </div>
+
+    <p class="dl-note">※ 본 자료는 국가법령정보센터·정부 공고 기준이며, 사업별 부처·지자체 개별 지침이 우선 적용될 수 있습니다. 우리 사업에 맞는 정확한 적용은 <a href="#quote">견적 문의</a>로 상담받으세요.</p>
+  </div>
+</section>
+
+<!-- FAQ (11) -->
+<section class="faq">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">자주 묻는 질문</h2>
+      <button class="collapse-btn" onclick="toggleCollapse(this)" data-open-label="질문 접기" data-close-label="자주 묻는 질문 펼쳐보기" aria-expanded="false"><span class="cb-label">자주 묻는 질문 펼쳐보기</span> <span class="cb-ico">▾</span></button>
+    </div>
+    <div class="collapse-wrap">
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">정산 검증은 어떻게 의뢰하나요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">하단 견적 문의 폼, 카카오톡 채널, 또는 전화(010-9691-0177)로 연락 주시면 담당 회계사가 직접 상담 후 진행합니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">제출 기한을 놓치면 어떻게 되나요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">기한 경과 시 발주처는 환수, 향후 사업 참여 제한 등 제재를 취할 수 있습니다. 기한이 임박했다면 <strong>신속히 연락</strong> 주시기 바랍니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">국고와 지방보조금은 무엇이 다른가요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content"><strong>국고</strong>는 보조금법 §27 적용·보조사업 건별 1억 이상·e나라도움, <strong>지방</strong>은 지방보조금법 §17 적용·보조사업 건별 3억 이상·보탬e. 근거 법령·기준·시스템이 모두 다릅니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">환수가 발생하는 가장 흔한 원인은?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">①적격증빙 누락(3만원 초과 거래), ②목적 외 사용, ③인건비 안분 오류, ④사업계획 변경 미보고, ⑤집행 한도 초과가 대표적입니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">정산 검증과 회계감사는 어떻게 다른가요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content"><strong>정산 검증</strong>은 보조사업 <strong>건별</strong>(추가·변경 교부분 합산) 1억(국고)/3억(지방) 기준의 사업비 검증이고, <strong>회계감사</strong>는 사업자가 받은 <strong>보조금 전체 총액</strong> 10억 이상일 때 적용되는 기관 재무제표 감사입니다. 의무 기준·범위·결과물이 다릅니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">지방보조금 3억 미만이면 검증 안 해도 되나요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">법정 의무는 보조사업 건별 3억 이상이지만, <strong>발주 지자체가 자체 지침으로 더 낮은 금액부터 검증을 요구</strong>하는 경우가 많습니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">추가 교부분도 검증 대상에 포함되나요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">예. 보조사업 <strong>건별 기준</strong>이므로 같은 사업의 추가·변경 교부분을 모두 합산해 의무 여부를 판단합니다. (여러 사업을 합친 전체 총액 기준이 아닙니다.)</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">R&D 정산은 일반 보조금과 다른가요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">예. <strong>직접비·간접비 구분, 연구원 인건비 산정, 연구장비비 처리</strong> 등 특수 규정이 적용되며 NTIS 등 별도 시스템도 사용합니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">적격증빙으로 인정 안 되는 사례는?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">3만원 초과 거래의 간이영수증, 사업 목적과 무관한 거래, 사업기간 외 거래 등이 대표적입니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">검증 소요 기간은 얼마인가요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">사업 규모·복잡도에 따라 다르지만 일반적으로 <strong>수임 후 1주일 ~ 4주</strong>. 자료 제출이 빠르면 더 단축됩니다.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">전국 어디서나 의뢰 가능한가요?<span class="faq-icon">+</span></div><div class="faq-a"><div class="faq-a-content">예. 자료 송수신은 <strong>전국 비대면 처리</strong>되어 전국 어디서나 의뢰 가능합니다.</div></div></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- 용어 사전 -->
+<section class="glossary" id="glossary">
+  <div class="container">
+    <div class="section-head center">
+      <div class="section-tag">GLOSSARY</div>
+      <h2 class="section-title">보조금 용어 사전</h2>
+      <p class="section-desc">보조금 정산·검증에서 자주 쓰이는 핵심 용어를 정리했습니다.</p>
+      <button class="collapse-btn" onclick="toggleCollapse(this)" data-open-label="용어 사전 접기" data-close-label="용어 사전 펼쳐보기" aria-expanded="false"><span class="cb-label">용어 사전 펼쳐보기</span> <span class="cb-ico">▾</span></button>
+    </div>
+    <div class="collapse-wrap">
+    <div class="gloss-list">
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">민간이전</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">국가·지자체가 민간 부문(법인·단체·개인)에 <strong>반대급부 없이</strong> 지급하는 경비입니다. 예산과목상 민간경상보조·민간자본보조 등으로 분류되며, 보조금의 대표적 형태에 해당합니다.</div></div></div>
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">보조사업</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">국가·지자체로부터 <strong>보조금을 교부받아 수행하는 사무·사업</strong>입니다. 보조사업자는 교부 목적과 조건에 따라 집행하고, 종료 후 정산·보고할 의무를 집니다.</div></div></div>
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">민간위탁</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">행정기관의 사무 일부를 법인·단체·개인에게 맡겨 수행하게 하는 것입니다. 위탁사업비는 협약과 개별 법령·지침에 따라 정산하며, <strong>재원이 보조금이면 정산 검증 대상</strong>이 됩니다.</div></div></div>
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">부담금(자부담)</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">보조사업 총사업비 중 보조금 외에 <strong>보조사업자가 자체 재원으로 부담</strong>하는 금액입니다. 자부담 집행분도 정산·검증 범위에 포함되는 것이 일반적입니다.</div></div></div>
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">특정사업자</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">보조금 교부 대상으로 <strong>지정된 특정 보조사업자</strong>를 말합니다. 공모·지정 절차를 거쳐 선정되며, 교부 결정에 명시된 조건을 준수해야 합니다.</div></div></div>
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">간접보조사업자</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">보조사업자로부터 <strong>다시 보조금을 받아(재교부)</strong> 사업의 일부를 수행하는 자입니다. 간접보조금에도 목적 외 사용 금지·정산 의무가 동일하게 적용됩니다.</div></div></div>
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">정산보고서</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">보조사업 종료 후 보조금의 <strong>수입·집행 내역을 비목별로 정리</strong>해 제출하는 보고서입니다. 실적보고서와 함께 제출되며 검증·정산의 기초 자료가 됩니다.</div></div></div>
+      <div class="gloss-item"><button class="gloss-q" onclick="toggleGloss(this)" aria-expanded="false"><h3 class="gloss-term">검증보고서</h3><span class="gloss-icon">+</span></button><div class="gloss-a"><div class="gloss-a-content">공인회계사·회계법인이 <strong>정산보고서의 적정성을 독립적으로 검증</strong>한 결과를 담은 보고서입니다. 증빙 적격성·집행 적정성을 확인하며, 발주처 제출용 공식 서류입니다.</div></div></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote" id="quote">
+  <video class="bg-video" muted loop playsinline preload="none">
+    <source src="growth-bg.mp4" type="video/mp4">
+  </video>
+  <div class="bg-video-overlay"></div>
+  <div class="container">
+    <div class="section-head center" style="position:relative">
+      <div class="section-tag">CONTACT</div>
+      <h2 class="section-title">빠른 견적문의</h2>
+      <p class="section-desc">정보를 남겨주시면 담당 회계사가 직접 연락드려 정확한 견적과 일정을 안내합니다.</p>
+    </div>
+    <!--
+      [견적 폼 전송 안내]
+      이 폼은 서버리스 폼 서비스 'FormSubmit'을 통해 woody@beyondcpa.co.kr 로 전송됩니다.
+      (별도 백엔드 불필요 · Formspree와 동일한 방식의 서비스)
+      ▸ 전송 로직은 파일 하단 <script>의 submitQuote() 함수 참고.
+      ▸ 받는 이메일 변경: submitQuote() 안의 fetch URL
+            https://formsubmit.co/ajax/받는메일주소  부분을 수정.
+      ▸ (대안) Formspree로 바꾸려면: 아래 form 태그를
+            <form action="https://formspree.io/f/FORM_ID_HERE" method="POST">
+        로 바꾸고 각 input의 name 속성(이미 부여됨)을 그대로 사용하면 됩니다.
+    -->
+    <form class="quote-form" id="quoteForm" onsubmit="return submitQuote(event)">
+      <div class="form-row">
+        <div class="form-group"><div class="form-label">기관/회사명 <span class="req">*</span></div><input type="text" name="org" class="form-input" required placeholder="예: ○○재단"></div>
+        <div class="form-group"><div class="form-label">담당자명</div><input type="text" name="name" class="form-input" placeholder="홍길동"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><div class="form-label">연락처 <span class="req">*</span></div><input type="tel" name="phone" class="form-input" required placeholder="010-0000-0000"></div>
+        <div class="form-group"><div class="form-label">이메일</div><input type="email" name="email" class="form-input" placeholder="contact@example.com"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><div class="form-label">사업 종류</div>
+          <select name="type" class="form-select">
+            <option value="">선택해주세요</option>
+            <option value="국고보조금">국고보조금 정산 검증</option>
+            <option value="지방보조금">지방보조금 정산 검증</option>
+            <option value="위탁사업">위탁사업비 정산</option>
+            <option value="R&D">R&D 정산</option>
+            <option value="외부감사">보조사업자 회계감사</option>
+            <option value="기타">기타 / 상담 필요</option>
+          </select>
+        </div>
+        <div class="form-group"><div class="form-label">총사업비 규모</div><input type="text" name="scale" class="form-input" placeholder="예: 5억 원"></div>
+      </div>
+      <div class="form-group full"><div class="form-label">추가 사항 · 일정</div><textarea name="memo" class="form-textarea" placeholder="사업 개요, 정산 마감 예정일, 기타 요청사항을 자유롭게 적어주세요."></textarea></div>
+      <label class="form-consent">
+        <input type="checkbox" name="privacy_consent" value="동의" required>
+        <span><strong>[개인정보 수집·이용 동의]</strong> <span class="req">*</span> 견적 상담을 위해 기관/회사명, 담당자명, 연락처, 이메일 등을 수집하며, 상담·견적 안내 목적 달성 후 파기합니다. 자세한 내용은 <a href="privacy.html" target="_blank" rel="noopener">개인정보처리방침</a>을 확인하세요.</span>
+      </label>
+      <button type="submit" class="form-submit">문의 보내기 →</button>
+      <p class="form-note">제출 정보는 견적 검토 외 다른 용도로 사용되지 않습니다.</p>
+    </form>
+  </div>
+</section>
+
+<!-- 본사 홈페이지 안내 밴드 -->
+<section class="mainsite-cta">
+  <div class="container">
+    <div class="ms-inner">
+      <div>
+        <div class="ms-title">보조금 정산 외 <span>세무 · 회계 · 재무자문</span>이 필요하신가요?</div>
+        <div class="ms-desc">이 페이지는 보조금 사업비 정산 검증 전용 페이지입니다. 세무기장, 세무컨설팅, 회계감사, M&amp;A, 기업가치평가 등 비욘드택스의 전체 서비스는 홈페이지에서 확인하실 수 있습니다.</div>
+      </div>
+      <a href="https://www.beyondcpa.co.kr" target="_blank" rel="noopener" class="ms-btn">비욘드택스 홈페이지 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="brand"><div class="brand-mark">B</div><div><div class="brand-name">BEYOND TAX</div><div class="brand-sub">보조금 사업비 정산 전문 센터</div></div></div>
+        <div class="footer-slogan">절세, 그 이상의 가치까지</div>
+        <div class="footer-info">비욘드택스(신정회계법인)<br><strong>대표전화 · 010-9691-0177 · 010-3647-7238</strong><br>전국 비대면 의뢰 가능<br>이메일 · woody@beyondcpa.co.kr</div>
+      </div>
+      <div><h4>서비스</h4><ul><li>국고보조금 정산 검증</li><li>지방보조금 정산 검증</li><li>위탁사업비 정산</li><li>R&D 정산 검증</li><li>보조사업자 회계감사</li></ul></div>
+      <div><h4>바로가기</h4><ul><li><a href="#downloads">자료실 · 양식 다운로드</a></li><li><a href="#glossary">보조금 용어 사전</a></li><li><a href="#quote">빠른 견적문의</a></li><li><a href="tel:01096910177">전화 상담</a></li><li><a href="privacy.html">개인정보처리방침</a></li><li><a href="https://www.beyondcpa.co.kr" target="_blank" rel="noopener">비욘드택스 홈페이지</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">© 보조금 사업비 정산 전문 센터. All rights reserved. · <a href="privacy.html" style="color:rgba(255,255,255,0.7);font-weight:700">개인정보처리방침</a></div>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<div class="floating">
+  <a href="#quote" class="float-btn">빠른 견적문의</a>
+  <a href="#" onclick="openKakao(event)" class="float-btn kakao js-kakao">💬 카톡문의</a>
+  <a href="tel:01096910177" class="float-btn phone">☏ 010-9691-0177</a>
+  <a href="https://www.beyondcpa.co.kr" target="_blank" rel="noopener" class="float-btn site">홈페이지</a>
+</div>
+
+<!-- 모바일 하단 고정 CTA 바 -->
+<nav class="mobile-cta" aria-label="빠른 연락">
+  <a href="tel:01096910177" class="mcta phone"><span class="mcta-ico">☏</span>전화</a>
+  <a href="#" onclick="openKakao(event)" class="mcta kakao js-kakao"><span class="mcta-ico">💬</span>카톡</a>
+  <a href="#quote" class="mcta quote"><span class="mcta-ico">✉</span>견적문의</a>
+  <a href="https://www.beyondcpa.co.kr" target="_blank" rel="noopener" class="mcta site"><span class="mcta-ico">🏠</span>홈페이지</a>
+</nav>
+
+<script>
+const diagState = { 1:'', 2:'', 3:'', 4:'' };
+let currentStep = 1;
+function diagAnswer(step, value) {
+  diagState[step] = value;
+  document.getElementById('bar'+step).classList.add('done');
+  if (step < 4) {
+    document.querySelector('[data-step="'+step+'"]').style.display='none';
+    document.querySelector('[data-step="'+(step+1)+'"]').style.display='block';
+    currentStep = step+1;
+  } else showDiagResult();
+}
+function diagBack() {
+  if (currentStep > 1) {
+    document.querySelector('[data-step="'+currentStep+'"]').style.display='none';
+    document.querySelector('[data-step="'+(currentStep-1)+'"]').style.display='block';
+    document.getElementById('bar'+(currentStep-1)).classList.remove('done');
+    currentStep -= 1;
+  }
+}
+function diagReset() {
+  for (let i=1;i<=4;i++){ diagState[i]=''; document.getElementById('bar'+i).classList.remove('done'); document.querySelector('[data-step="'+i+'"]').style.display = i===1?'block':'none'; }
+  document.getElementById('diagResult').classList.remove('show');
+  currentStep = 1;
+}
+function showDiagResult() {
+  document.querySelector('[data-step="4"]').style.display='none';
+  document.getElementById('diagResult').classList.add('show');
+  const type = diagState[1], amount = diagState[2], urgent = diagState[3], system = diagState[4];
+
+  // 금액 구간
+  const under1 = amount==='1억미만';
+  const amt1to3 = amount==='1~3억';
+  const amt3plus = amount==='3~10억' || amount==='10억이상';
+  const amt1plus = !under1;
+
+  // 종류 + 금액으로 판정 (status: 의무 / 가능성 / 확인 / 권장)
+  let status = '권장', lawText = '';
+  if (type==='국고') {
+    if (amt1plus) { status='의무'; lawText='보조금법 §27에 따른 정산 검증 <strong>의무 대상</strong>입니다. (국고보조금 보조사업 건별 1억 원 이상, 추가·변경 교부분 합산)'; }
+    else { status='권장'; lawText='국고보조금 1억 원 미만으로 법정 의무는 아니나, 환수 위험 대비 자발적 검증을 권장합니다.'; }
+  } else if (type==='지방') {
+    if (amt3plus) { status='의무'; lawText='지방보조금법 §17에 따른 정산 검증 <strong>의무 대상</strong>입니다. (지방보조금 보조사업 건별 3억 원 이상, 추가·변경 교부분 합산)'; }
+    else if (amt1to3) { status='확인'; lawText='지방보조금 3억 원 미만은 법정 의무 대상은 아니지만, 발주 지자체가 자체 지침으로 검증을 요구하는 경우가 많아 확인이 필요합니다.'; }
+    else { status='권장'; lawText='지방보조금 소액 사업으로 법정 의무는 아니나, 증빙 적정성 점검 차원의 검증을 권장합니다.'; }
+  } else if (type==='위탁') {
+    if (amt3plus) { status='가능성'; lawText='위탁사업비는 법정 금액 기준이 아닌 협약·지원기관 지침에 따라 결정되지만, <strong>재원의 원천이 국고·지방보조금이거나 상위기관이 요구하는 경우 정산 검증은 필수</strong>입니다. 규모상 검증을 요구받을 가능성이 높습니다.'; }
+    else { status='확인'; lawText='위탁사업비는 협약·지원기관 지침에 따라 검증 여부가 결정됩니다. 다만 <strong>원천이 국고·지방보조금이거나 상위기관이 요구하면 정산 검증은 필수</strong>이므로, 협약서상 정산 검증 조항을 확인해 드립니다.'; }
+  } else { // R&D
+    if (amt3plus) { status='가능성'; lawText='R&D 과제는 협약·전문기관 규정에 따라 정산 검증이 적용되며 직접비·간접비 구분 등 특수 규정이 적용됩니다. <strong>원천이 국고·지방보조금이거나 상위기관이 요구하는 경우 정산 검증은 필수</strong>이며, 규모상 검증 대상일 가능성이 높습니다.'; }
+    else { status='확인'; lawText='R&D 과제는 협약·전문기관(NTIS 등) 규정에 따라 정산 방식이 결정됩니다. <strong>원천이 국고·지방보조금이거나 상위기관이 요구하면 정산 검증은 필수</strong>이므로, 과제 협약 기준을 확인해 드립니다.'; }
+  }
+
+  // 시급도
+  let urgencyText = '';
+  if (urgent==='1개월이내') urgencyText='<strong>긴급</strong> — 즉시 연락 권장 (제출 기한 임박)';
+  else if (urgent==='1~3개월') urgencyText='신속 진행 권장 (검증 1주일~4주 소요)';
+  else if (urgent==='3개월이후') urgencyText='여유 있음 — 미리 상담 시 안정적 진행';
+  else urgencyText='종료일 확정 전이라도 사전 상담으로 자료 준비를 시작할 수 있습니다.';
+
+  // 사용 시스템
+  let systemText = '';
+  if (system==='e나라도움') systemText='국고보조금은 <strong>e나라도움</strong>으로 정산 처리됩니다. 시스템 입력·증빙 정합성까지 함께 점검합니다.';
+  else if (system==='보탬e') systemText='지방보조금은 <strong>보탬e</strong>로 정산 처리됩니다. 지자체별 지침에 맞춰 점검합니다.';
+  else if (system==='둘다') systemText='<strong>e나라도움·보탬e</strong> 양 시스템 모두 실무 전담 대응합니다.';
+  else systemText='사용 시스템은 상담 시 함께 확인해 정합성을 점검해 드립니다.';
+
+  // 판정 라벨/타이틀
+  const tagMap = { '의무':'검증 의무 대상', '가능성':'검증 대상 가능성 높음', '확인':'검증 여부 확인 필요', '권장':'검증 권장' };
+  const titleMap = {
+    '의무':'귀 기관은 정산 검증 의무 대상입니다.',
+    '가능성':'정산 검증 대상일 가능성이 높습니다.',
+    '확인':'검증 의무 여부 확인이 필요합니다.',
+    '권장':'법적 의무가 있는 것은 아니지만 상위기관 요구에 따라 검증이 필요할 수 있습니다.'
+  };
+  document.getElementById('resultTag').textContent = tagMap[status];
+  document.getElementById('resultTitle').textContent = titleMap[status];
+  document.getElementById('resultDetail').innerHTML = `
+    <div style="margin-bottom:10px"><strong>판단 근거:</strong> ${lawText}</div>
+    <div style="margin-bottom:10px"><strong>시급도:</strong> ${urgencyText}</div>
+    <div style="margin-bottom:10px"><strong>사용 시스템:</strong> ${systemText}</div>
+    <div>정확한 검증 범위·일정·비용은 담당 회계사가 직접 연락드려 안내합니다. 아래로 문의 남겨주세요.</div>
+  `;
+}
+function showIndustry(id) {
+  document.querySelectorAll('.ind-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.ind-content').forEach(c=>c.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('ind-'+id).classList.add('active');
+}
+function toggleFaq(el) { el.parentElement.classList.toggle('open'); }
+function toggleGloss(btn) { var item = btn.parentElement; var open = item.classList.toggle('open'); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+function toggleDl(btn) { var g = btn.parentElement; var open = g.classList.toggle('open'); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+function toggleCollapse(btn) { var wrap = btn.closest('.container').querySelector('.collapse-wrap'); var open = wrap.classList.toggle('open'); btn.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); var lbl = btn.querySelector('.cb-label'); if (lbl) lbl.textContent = open ? (btn.dataset.openLabel || '사례 접기') : (btn.dataset.closeLabel || '사례 펼쳐보기'); }
+/* ── 카카오톡 채널 URL: 모든 카톡 버튼의 단일 관리 지점 ──
+   URL을 바꾸려면 아래 한 줄만 수정하면 됩니다. (미정 시 'KAKAO_CHANNEL_URL_HERE') */
+const KAKAO_CHANNEL_URL = 'http://pf.kakao.com/_hFjcG/chat';
+function openKakao(e) { if (e) e.preventDefault(); window.open(KAKAO_CHANNEL_URL, '_blank', 'noopener'); }
+// .js-kakao 링크들의 href를 상수값으로 일괄 주입(스크립트 비활성 환경에서도 실제 링크로 동작)
+(function(){
+  if (KAKAO_CHANNEL_URL && KAKAO_CHANNEL_URL !== 'KAKAO_CHANNEL_URL_HERE') {
+    Array.prototype.forEach.call(document.querySelectorAll('a.js-kakao'), function(a){
+      a.setAttribute('href', KAKAO_CHANNEL_URL);
+      a.setAttribute('target', '_blank');
+      a.setAttribute('rel', 'noopener');
+    });
+  }
+})();
+/* ── 문의 접수 엔드포인트: 구글 Apps Script 웹앱 URL (단일 관리 지점) ──
+   구글 시트에 자동 저장 + 메일 알림. 웹앱 배포 후 받은 '…/exec' URL로 아래 한 줄만 교체하세요.
+   (미설정 시 'GSHEET_ENDPOINT_HERE') */
+const GSHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxOYN47LLSNE1CLYjZrAuuoD_pXXWsHgWwyKCaLdU4LUz7V8fZMEYrnYGo3EB-6fRvFNg/exec';
+
+function submitQuote(e) {
+  e.preventDefault();
+  const form = e.target;
+  const btn = form.querySelector('.form-submit');
+  const d = new FormData(form);
+  const payload = {
+    org:    d.get('org') || '',
+    name:   d.get('name') || '',
+    phone:  d.get('phone') || '',
+    email:  d.get('email') || '',
+    type:   d.get('type') || '',
+    scale:  d.get('scale') || '',
+    memo:   d.get('memo') || '',
+    consent: d.get('privacy_consent') || '',
+    page:   location.href
+  };
+  if (!GSHEET_ENDPOINT || GSHEET_ENDPOINT === 'GSHEET_ENDPOINT_HERE') {
+    alert('문의 접수 설정이 아직 완료되지 않았습니다. 전화(010-9691-0177)로 문의 부탁드립니다.');
+    return false;
+  }
+  btn.disabled = true; btn.textContent = '전송 중...';
+  // Content-Type 헤더를 생략 → 단순요청(text/plain)으로 전송되어 Apps Script의 CORS preflight 문제를 회피
+  fetch(GSHEET_ENDPOINT, { method: 'POST', body: JSON.stringify(payload) })
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      if (!res || res.result !== 'success') { throw new Error((res && res.message) || '전송 실패'); }
+      form.innerHTML = '<div style="text-align:center;padding:34px 12px">'
+        + '<div style="font-size:50px;margin-bottom:14px">✅</div>'
+        + '<div style="font-size:21px;font-weight:800;color:var(--black);margin-bottom:10px">문의가 정상 접수되었습니다.</div>'
+        + '<div style="color:var(--text-mid);font-size:15px">담당 회계사가 빠르게 연락드리겠습니다. 감사합니다.</div>'
+        + '<div style="margin-top:14px;font-weight:800;color:var(--primary);font-size:19px">☏ 010-9691-0177</div></div>';
+    })
+    .catch(function(){
+      btn.disabled = false; btn.textContent = '문의 보내기 →';
+      alert('전송에 실패했습니다. 잠시 후 다시 시도하시거나 전화(010-9691-0177)로 문의 부탁드립니다.');
+    });
+  return false;
+}
+
+// 스크롤 등장 애니메이션 (IntersectionObserver)
+(function(){
+  if (!('IntersectionObserver' in window)) return;
+  var up = document.querySelectorAll('.section-head, .urgent-head, .urgent-card, .strength-card, .svc-card, .reg-card, .case-card, .sys-card, .ind-content, .dl-group, .criteria-table, .record-stat, .diag-card, .quote-form, .proc-step, .faq-item');
+  Array.prototype.forEach.call(up, function(el){ el.classList.add('reveal'); });
+  var heroEls = document.querySelectorAll('.hero-badge, .hero h1, .hero-sub, .hero-ctas, .hero-stats');
+  Array.prototype.forEach.call(heroEls, function(el, i){ el.classList.add('reveal'); el.style.transitionDelay = (i * 0.1) + 's'; });
+  Array.prototype.forEach.call(document.querySelectorAll('.positioning-grid > div:first-child, .greeting-photo'), function(el){ el.classList.add('reveal','reveal-left'); });
+  Array.prototype.forEach.call(document.querySelectorAll('.pos-visual, .greeting-body'), function(el){ el.classList.add('reveal','reveal-right'); });
+  Array.prototype.forEach.call(document.querySelectorAll('.urgent-grid, .strength-grid, .svc-grid, .reg-grid, .sys-grid, .proc-steps, .case-grid, .faq-list, .office-grid'), function(grid){
+    Array.prototype.forEach.call(grid.children, function(child, i){ if (child.classList.contains('reveal')) child.style.transitionDelay = (i * 0.07) + 's'; });
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ e.target.classList.toggle('in', e.isIntersecting); });
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+  Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(el){ io.observe(el); });
+})();
+
+// 숫자 카운트업
+(function(){
+  var nums = document.querySelectorAll('[data-count]');
+  if (!nums.length) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!('IntersectionObserver' in window) || reduce) return;
+  function run(el){
+    var target = parseFloat(el.getAttribute('data-count')), dur = 1300, start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased);
+      if (p < 1) requestAnimationFrame(step); else el.textContent = target;
+    }
+    requestAnimationFrame(step);
+  }
+  Array.prototype.forEach.call(nums, function(el){ el.textContent = '0'; });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting){ run(e.target); } else { e.target.textContent = '0'; } });
+  }, { threshold: 0.6 });
+  Array.prototype.forEach.call(nums, function(el){ io.observe(el); });
+})();
+
+// 스크롤 진행바
+(function(){
+  var bar = document.getElementById('scrollBar');
+  if (!bar) return;
+  function upd(){ var h = document.documentElement; var max = h.scrollHeight - h.clientHeight; bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%'; }
+  window.addEventListener('scroll', upd, { passive: true });
+  window.addEventListener('resize', upd);
+  upd();
+})();
+
+// 버튼 물결(ripple)
+(function(){
+  function addRipple(e){
+    var t = e.currentTarget, rect = t.getBoundingClientRect();
+    var size = Math.max(rect.width, rect.height);
+    var s = document.createElement('span');
+    s.className = 'ripple';
+    s.style.width = s.style.height = size + 'px';
+    s.style.left = ((e.clientX != null ? e.clientX : rect.left + rect.width / 2) - rect.left - size / 2) + 'px';
+    s.style.top = ((e.clientY != null ? e.clientY : rect.top + rect.height / 2) - rect.top - size / 2) + 'px';
+    t.appendChild(s);
+    setTimeout(function(){ if (s.parentNode) s.parentNode.removeChild(s); }, 600);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.btn, .nav-cta, .form-submit, .float-btn'), function(b){ b.addEventListener('click', addRipple); });
+})();
+
+// 배경 동영상: 화면에 보일 때만 재생(성능 최적화 · 4K 동시 디코딩 방지)
+(function(){
+  var vids = document.querySelectorAll('.bg-video');
+  if (!vids.length) return;
+  function tryPlay(v){ var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+  if (!('IntersectionObserver' in window)) {
+    Array.prototype.forEach.call(vids, tryPlay);
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      var v = en.target;
+      if (en.isIntersecting) {
+        if (v.preload === 'none') v.preload = 'auto';
+        tryPlay(v);
+      } else {
+        v.pause();
+      }
+    });
+  }, { threshold: 0.15 });
+  Array.prototype.forEach.call(vids, function(v){ io.observe(v); });
+})();
+
+// 마퀴 스크롤 가속
+(function(){
+  var mq = document.querySelector('.marquee-wrap');
+  if (!mq) return;
+  var t;
+  window.addEventListener('scroll', function(){
+    mq.classList.add('marquee-fast');
+    clearTimeout(t);
+    t = setTimeout(function(){ mq.classList.remove('marquee-fast'); }, 500);
+  }, { passive: true });
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "보조금 사업비 정산 전문 센터 — 정산보고서·검증보고서 양식 다운로드",
+  "description": "보조사업 정산보고서·검증보고서 별지 서식 무료 다운로드. 국고·지방보조금 정산 검증 전문, 삼일회계법인 감사본부 출신 공인회계사.",
+  "inLanguage": "ko",
+  "provider": {
+    "@type": "ProfessionalService",
+    "name": "보조금 사업비 정산 전문 센터",
+    "telephone": "+82-10-9691-0177",
+    "email": "woody@beyondcpa.co.kr",
+    "areaServed": "KR"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "보조금 정산 자료실 · 양식 다운로드",
+    "itemListElement": [
+      { "@type": "DigitalDocument", "position": 1, "name": "보조사업 실적보고서 및 정산보고서 작성지침 (기획예산처공고 제2026-51호)", "encodingFormat": "application/pdf", "url": "자료실/작성지침_실적정산보고서_2026.pdf" },
+      { "@type": "DigitalDocument", "position": 2, "name": "보조사업 정산보고서 검증지침 (기획재정부공고 제2024-228호)", "encodingFormat": "application/pdf", "url": "자료실/검증지침_정산보고서_2024.pdf" },
+      { "@type": "DigitalDocument", "position": 3, "name": "[별지 1호] 보조사업 실적보고서", "encodingFormat": "application/pdf", "url": "자료실/별지1_보조사업_실적보고서.pdf" },
+      { "@type": "DigitalDocument", "position": 4, "name": "[별지 2호] 보조사업 정산보고서", "encodingFormat": "application/pdf", "url": "자료실/별지2_보조사업_정산보고서.pdf" },
+      { "@type": "DigitalDocument", "position": 5, "name": "[별지 3호] 보조비목별 총괄명세서", "encodingFormat": "application/pdf", "url": "자료실/별지3_보조비목별_총괄명세서.pdf" },
+      { "@type": "DigitalDocument", "position": 6, "name": "[별지 4호] 보조비목별 일자별 집행내역", "encodingFormat": "application/pdf", "url": "자료실/별지4_보조비목별_일자별_집행내역.pdf" },
+      { "@type": "DigitalDocument", "position": 7, "name": "[별표 1] 보조비목·보조세목별 산정기준", "encodingFormat": "application/pdf", "url": "자료실/별표1_보조비목_보조세목별_산정기준.pdf" },
+      { "@type": "DigitalDocument", "position": 8, "name": "[검증 별지 1호] 정산보고서에 대한 검증보고서", "encodingFormat": "application/pdf", "url": "자료실/검증_별지1_검증보고서.pdf" },
+      { "@type": "DigitalDocument", "position": 9, "name": "[검증 별지 2호] 정산보고서 검증결과", "encodingFormat": "application/pdf", "url": "자료실/검증_별지2_검증결과.pdf" },
+      { "@type": "DigitalDocument", "position": 10, "name": "[검증 별지 3호] 보조비목별 불인정금액 내역", "encodingFormat": "application/pdf", "url": "자료실/검증_별지3_불인정금액_내역.pdf" }
+    ]
+  }
+}
+</script>
+<script>
+(function(){
+  var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- floating shapes ---------- */
+  var kinds = ['d-ring','d-sq','d-tri','d-dots','d-blob','d-ring'];
+  var secs = [].slice.call(document.querySelectorAll('section')).filter(function(sec){
+    return !sec.querySelector('video') && sec.offsetHeight > 300;
+  });
+  secs.forEach(function(sec, si){
+    var d = document.createElement('div'); d.className = 'deco';
+    for (var k = 0; k < 4; k++) {
+      var i = document.createElement('i'); var kind = kinds[(si + k) % kinds.length];
+      i.className = kind;
+      var size = kind === 'd-blob' ? 260 + (k * 37 % 120) : kind === 'd-dots' ? 110 : 40 + ((si * 7 + k * 13) % 70);
+      i.style.width = size + 'px'; i.style.height = size + 'px';
+      var left = (k % 2 ? 78 + (si * 5 % 16) : 2 + (si * 9 % 14));
+      var top = 8 + ((si * 17 + k * 29) % 80);
+      i.style.left = left + '%'; i.style.top = top + '%';
+      i.style.setProperty('--dx', ((k % 2 ? -1 : 1) * (10 + k * 6)) + 'px');
+      i.style.setProperty('--dy', (-(12 + k * 5)) + 'px');
+      i.style.setProperty('--dr', ((k % 2 ? -1 : 1) * (15 + k * 10)) + 'deg');
+      if (!RM) i.style.animation = 'dFloat ' + (9 + k * 3) + 's ease-in-out ' + (-k * 2) + 's infinite';
+      d.appendChild(i);
+    }
+    sec.insertBefore(d, sec.firstChild);
+  });
+  var io0 = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) e.target.classList.add('on'); }); }, {threshold: .05});
+  document.querySelectorAll('.deco').forEach(function(d){ io0.observe(d); });
+
+  /* ---------- criteria ruler ---------- */
+  var range = document.getElementById('crRange');
+  if (range) {
+    var P = [[0,0],[18,1],[42,3],[85,10],[100,12]];
+    var amtOf = function(p){ for (var i = 1; i < P.length; i++) { if (p <= P[i][0]) { var a = P[i-1], b = P[i]; return a[1] + (b[1]-a[1]) * (p-a[0]) / (b[0]-a[0]); } } return 12; };
+    var fill = document.getElementById('crFill'), knob = document.getElementById('crKnob'), amt = document.getElementById('crAmt');
+    var flags = [].slice.call(document.querySelectorAll('.cr-flag'));
+    var fmt = function(v){ if (v >= 12) return '12억 원 이상'; if (v < 0.01) return '0원'; var e = Math.floor(v), m = Math.round((v - e) * 10) * 1000; if (m === 10000) { e++; m = 0; } return (e ? e + '억 ' : '') + (m ? m.toLocaleString() + '만 ' : '') + '원'; };
+    var set = function(p){ var v = amtOf(p); fill.style.width = p + '%'; knob.style.left = p + '%'; amt.textContent = fmt(v); flags.forEach(function(f){ f.classList.toggle('on', v >= +f.dataset.v - 1e-9); }); };
+    range.addEventListener('input', function(){ touched = true; set(+range.value); });
+    var touched = false;
+    set(0);
+    var demo = function(){
+      if (RM) { range.value = 30; set(30); return; }
+      var t0 = null, seq = [[0,0],[1400,100],[2400,100],[3600,30]];
+      var step = function(ts){ if (touched) return; if (!t0) t0 = ts; var t = ts - t0, p = 30;
+        for (var i = 1; i < seq.length; i++) { if (t <= seq[i][0]) { var a = seq[i-1], b = seq[i], k = (t - a[0]) / (b[0] - a[0]); k = k < .5 ? 2*k*k : 1 - Math.pow(-2*k + 2, 2) / 2; p = a[1] + (b[1]-a[1]) * k; break; } }
+        range.value = p; set(p); if (t < seq[seq.length-1][0]) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    };
+    var io1 = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { demo(); io1.disconnect(); } }); }, {threshold: .5});
+    io1.observe(document.getElementById('crRuler'));
+  }
+
+  /* ---------- process cycle ---------- */
+  var wrap = document.getElementById('pcWrap');
+  if (wrap) {
+    var nodes = [].slice.call(wrap.querySelectorAll('.pc-node'));
+    var prog = document.getElementById('pcProg'), dot = document.getElementById('pcDot');
+    var num = document.getElementById('pcNum'), nm = document.getElementById('pcName');
+    var C = 2 * Math.PI * 150, cur = -1, timer = null;
+    var go = function(i){
+      cur = i; nodes.forEach(function(n, k){ n.classList.toggle('on', k === i); });
+      prog.style.strokeDashoffset = C * (1 - (i + 1) / 4);
+      var r = wrap.querySelector('.pc-ring').getBoundingClientRect().width / 400 * 150;
+      var ang = i * Math.PI / 2 - Math.PI / 2;
+      dot.style.transform = 'translate(' + (Math.cos(ang) * r) + 'px,' + (Math.sin(ang) * r) + 'px)';
+      num.textContent = i + 1; nm.textContent = nodes[i].querySelector('.pc-name').textContent;
+    };
+    var play = function(){ clearInterval(timer); timer = setInterval(function(){ go((cur + 1) % 4); }, 2600); };
+    nodes.forEach(function(n, k){ n.addEventListener('click', function(){ go(k); play(); }); });
+    var io2 = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { if (cur < 0) go(0); if (!RM) play(); } else clearInterval(timer); }); }, {threshold: .3});
+    io2.observe(wrap);
+  }
+})();
+
+</script>
+</body>
+</html>
